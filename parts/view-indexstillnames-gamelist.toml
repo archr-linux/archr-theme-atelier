@@ -107,7 +107,7 @@ of = "systems"
 axis = "horizontal"
 visible = "$systemcarousel_visible"
 rect = { h = 1.0, w = 1.0, x = 0.0, y = "$systemcarousel_rect_y_2" }
-item = { h = "$systemcarousel_item_h_2", image = ["systems/controllers-named/${item}.svg", "systems/controllers-named/_fallback.svg"], text = "${item.name}", w = "$systemcarousel_item_w" }
+item = { h = "$systemcarousel_item_h_2", image = ["systems/controllers-named/${system}.svg", "system.logo", "system.image"], text = "${item.name}", w = "$systemcarousel_item_w" }
 loop = true
 opacity = 0.55
 selected = { opacity = 1.0, scale = "$systemcarousel_selected_scale" }
@@ -251,6 +251,7 @@ row = "$gamelisttextlist_row"
 scroll = "center"
 selected = { color = "$titleColor", fill = "$accentColor" }
 size = "$listSize"
+whole_rows = true
 z = 200
 
 [[view.indexstillnames-gamelist.games.el]]

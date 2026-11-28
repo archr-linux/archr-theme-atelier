@@ -18,6 +18,11 @@ What changed for 4:3 handhelds:
 
 Install it from Settings › Appearance › Theme store.
 
+Systems, collections and apps Arch R has and the original does not got
+pictures made in the theme's style (their name in the theme's font). Marks
+used there: itch.io logo © itch corp; play-circle, tools and modules icons:
+SVG Repo.
+
 ---
 
 Conversão do tema Atelier, de **gerrykeys** (MIT), para o launcher do Arch R.

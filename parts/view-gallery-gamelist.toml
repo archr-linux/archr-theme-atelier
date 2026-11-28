@@ -107,7 +107,7 @@ of = "systems"
 axis = "horizontal"
 visible = "$systemcarousel_visible"
 rect = { h = 1.0, w = 1.0, x = 0.0, y = "$systemcarousel_rect_y" }
-item = { h = "$systemcarousel_item_h", image = ["system.logo", "systems/controllers/custom-collections.svg"], text = "${item.name}", w = "$systemcarousel_item_w" }
+item = { h = "$systemcarousel_item_h", image = ["system.logo", "system.image"], text = "${item.name}", w = "$systemcarousel_item_w" }
 loop = true
 opacity = 0.28
 selected = { opacity = 1.0, scale = "$systemcarousel_selected_scale" }
@@ -379,7 +379,7 @@ remove = ["gamelistcarousel", "gamelistinfo"]
 [[view.gallery-gamelist.details.el]]
 id = "fundo-ficha"
 kind = "rect"
-rect = { h = 0.53, w = 0.97, x = 0.015, y = 0.135 }
+rect = { h = 0.53, w = 0.93, x = 0.035, y = 0.135 }
 fill = "#00000099"
 radius = 0.012
 z = 899
@@ -388,12 +388,12 @@ z = 899
 id = "capa"
 kind = "image"
 src = ["game.cover", "game.screenshot"]
-rect = { h = 0.42, w = 0.94, x = 0.03, y = 0.15 }
+rect = { h = 0.42, w = 0.9, x = 0.05, y = 0.15 }
 radius = 0.01
 z = 900
 
 [[view.gallery-gamelist.details.el]]
 id = "botoes"
 kind = "actions"
-rect = { h = 0.05, w = 0.94, x = 0.03, y = 0.59 }
+rect = { h = 0.05, w = 0.9, x = 0.05, y = 0.59 }
 z = 900

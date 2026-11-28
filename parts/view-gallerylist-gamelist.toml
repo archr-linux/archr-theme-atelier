@@ -141,6 +141,7 @@ row = "$gamelisttextlist_row"
 scroll = "center"
 selected = { color = "$titleColor", fill = "$accentColor" }
 size = "$listSize"
+whole_rows = true
 z = 120
 
 [[view.gallerylist-gamelist.systems.el]]
@@ -441,7 +442,7 @@ remove = ["gamelistcarousel", "gamelistinfo"]
 [[view.gallerylist-gamelist.details.el]]
 id = "fundo-ficha"
 kind = "rect"
-rect = { h = 0.53, w = 0.97, x = 0.015, y = 0.135 }
+rect = { h = 0.53, w = 0.93, x = 0.035, y = 0.135 }
 fill = "#00000099"
 radius = 0.012
 z = 899
@@ -450,12 +451,12 @@ z = 899
 id = "capa"
 kind = "image"
 src = ["game.cover", "game.screenshot"]
-rect = { h = 0.42, w = 0.94, x = 0.03, y = 0.15 }
+rect = { h = 0.42, w = 0.9, x = 0.05, y = 0.15 }
 radius = 0.01
 z = 900
 
 [[view.gallerylist-gamelist.details.el]]
 id = "botoes"
 kind = "actions"
-rect = { h = 0.05, w = 0.94, x = 0.03, y = 0.59 }
+rect = { h = 0.05, w = 0.9, x = 0.05, y = 0.59 }
 z = 900

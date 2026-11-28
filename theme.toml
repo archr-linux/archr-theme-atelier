@@ -4,7 +4,7 @@ name = "Atelier"
 default_view = "index-gamelist"
 description = { en = "Atelier by gerrykeys, from ES-DE: line drawings of every controller, quiet type and the history of each system.", pt_BR = "Atelier de gerrykeys, vindo do ES-DE: desenhos de cada controle, tipografia calma e a história de cada sistema." }
 author = "gerrykeys (original); Arch R (conversion)"
-version = "1.0.1"
+version = "1.0.2"
 min_launcher = "0.6.0"
 license = "MIT"
 accent = "$accentColor"

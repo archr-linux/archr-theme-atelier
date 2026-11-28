@@ -141,6 +141,7 @@ row = "$gamelisttextlist_row"
 scroll = "center"
 selected = { color = "$titleColor", fill = "$accentColor" }
 size = "$listSize"
+whole_rows = true
 z = 120
 
 [[view.indexstilllist-gamelist.systems.el]]
@@ -305,6 +306,7 @@ row = "$gamelisttextlist_row"
 scroll = "center"
 selected = { color = "$titleColor", fill = "$accentColor" }
 size = "$listSize"
+whole_rows = true
 z = 200
 
 [[view.indexstilllist-gamelist.games.el]]
