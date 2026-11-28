@@ -1,0 +1,32 @@
+[options.colorscheme]
+# o subset "colorScheme" do tema original
+name = { en = "ColorScheme" }
+default = "noir"
+choices.noir = { name = { en = "Noir" } }
+
+choices.ivory = { name = { en = "Ivory" }, vars = { mutedColor = "#8A8378FF", titleColor = "#1C1A17FF", textColor = "#4D4943FF", bgColor = "#F3EFE8FF", listColor = "#7A7469FF", accentColor = "#9A7440FF", mediaambient_opacity = 0.25098, mediaambient_src = "core/images/ambient-shadow.png", mediaambient_tint = "#3B2F22FF", surfaceColor = "#E6E0D5FF", mediaplaceholder_opacity = 0.12549, faintColor = "#D4CDC1FF", gridDimOpacity = 0.75, selectionGlowColor = "#3B2F2266", systemart_tint = "#2A2622FF" } }
+
+choices.midnight = { name = { en = "Midnight" }, vars = { mutedColor = "#6B7583FF", titleColor = "#E9EDF2FF", textColor = "#A6AFBBFF", bgColor = "#0D1219FF", listColor = "#7E8896FF", accentColor = "#D2B47CFF", mediaambient_tint = "#8FAAD4FF", surfaceColor = "#141B24FF", faintColor = "#222B37FF", selectionGlowColor = "#8FAAD466", systemart_tint = "#E3E8EFFF" } }
+
+choices.oled = { name = { en = "OLED" }, vars = { mutedColor = "#767676FF", titleColor = "#F2F2F2FF", textColor = "#B3B3B3FF", bgColor = "#000000FF", listColor = "#8A8A8AFF", mediaambient_opacity = 0.1098, mediaambient_tint = "#FFFFFFFF", surfaceColor = "#0B0B0BFF", faintColor = "#262626FF", gridDimOpacity = 0.55, selectionGlowColor = "#FFFFFF40", systemart_tint = "#EDEDEDFF" } }
+
+choices.noiratmosphere = { name = { en = "Noir · atmosphere" }, vars = { roomlight_opacity = 0.21961, mediaambient_opacity = 0.25098, mediaambient_tint = "#333333FF", atmosphereOpacity = 0.13, selectionGlowColor = "#33333380" } }
+
+choices.ivoryatmosphere = { name = { en = "Ivory · atmosphere" }, vars = { mutedColor = "#8A8378FF", titleColor = "#1C1A17FF", textColor = "#4D4943FF", roomlight_opacity = 0.18039, bgColor = "#F3EFE8FF", listColor = "#7A7469FF", accentColor = "#9A7440FF", mediaambient_opacity = 0.25098, mediaambient_tint = "#333333FF", surfaceColor = "#E6E0D5FF", mediaplaceholder_opacity = 0.12549, faintColor = "#D4CDC1FF", atmosphereOpacity = 0.09, gridDimOpacity = 0.75, selectionGlowColor = "#33333370", systemart_tint = "#2A2622FF" } }
+
+choices.midnightatmosphere = { name = { en = "Midnight · atmosphere" }, vars = { mutedColor = "#6B7583FF", titleColor = "#E9EDF2FF", textColor = "#A6AFBBFF", roomlight_opacity = 0.21961, bgColor = "#0D1219FF", listColor = "#7E8896FF", accentColor = "#D2B47CFF", mediaambient_opacity = 0.25098, mediaambient_tint = "#333333FF", surfaceColor = "#141B24FF", faintColor = "#222B37FF", atmosphereOpacity = 0.13, selectionGlowColor = "#33333380", systemart_tint = "#E3E8EFFF" } }
+
+choices.oledatmosphere = { name = { en = "OLED · atmosphere" }, vars = { mutedColor = "#767676FF", titleColor = "#F2F2F2FF", textColor = "#B3B3B3FF", roomlight_opacity = 0.18824, bgColor = "#000000FF", listColor = "#8A8A8AFF", mediaambient_opacity = 0.21961, mediaambient_tint = "#333333FF", surfaceColor = "#0B0B0BFF", faintColor = "#262626FF", atmosphereOpacity = 0.12, gridDimOpacity = 0.55, selectionGlowColor = "#33333370", systemart_tint = "#EDEDEDFF" } }
+
+[options.fontsize]
+# o subset "fontSize" do tema original
+name = { en = "FontSize" }
+default = "medium"
+choices.medium = { name = { en = "medium" } }
+
+choices.large = { name = { en = "large" }, vars = { help_rect_h = 0.06, help_rect_y = 0.905, help_rect_h_2 = 0.06, help_rect_y_2 = 0.9, clock_rect_h = 0.0364, clock_rect_y = 0.0668, sysDescSize = 0.029, capsSize = 0.022, gamelisttextlist_row = 0.098, listSize = 0.032, gametitle_rect_y = 0.2078, gametitle_size = 0.054, gametitle_rect_y_2 = 0.2124, galleryTitleSize = 0.066, valueSize = 0.028, labelSize = 0.018, descSize = 0.028, sysTitleSize = 0.097, gameTitleSizeNarrow = 0.054, systemtitle_size_3 = 0.066 } }
+
+choices.small = { name = { en = "small" }, vars = { help_rect_h = 0.046, help_rect_y = 0.912, help_rect_h_2 = 0.046, help_rect_y_2 = 0.907, clock_rect_h = 0.03, clock_rect_y = 0.07, systemtitle_size = 0.066, sysDescSize = 0.0225, capsSize = 0.0165, gamecount_wrap = true, header_valign = "middle", gamelisttextlist_row = 0.08225, listSize = 0.0235, gametitle_rect_y_2 = 0.2035, galleryTitleSize = 0.052, valueSize = 0.022, labelSize = 0.0145, descSize = 0.0215, sysTitleSize = 0.075, gameTitleSizeNarrow = 0.046, gametitle_size_2 = 0.052, systemtitle_size_2 = 0.046 } }
+
+choices.x-large = { name = { en = "x-large" }, vars = { help_rect_h = 0.06, help_rect_y = 0.905, help_rect_h_2 = 0.068, help_rect_y_2 = 0.896, clock_rect_h = 0.0429, clock_rect_y = 0.06355, sysDescSize = 0.029, capsSize = 0.027, gamelisttextlist_row = 0.10413, listSize = 0.035, gametitle_rect_y = 0.2082, gametitle_size = 0.054, gametitle_rect_y_2 = 0.2127, galleryTitleSize = 0.066, valueSize = 0.028, labelSize = 0.018, descSize = 0.028, sysTitleSize = 0.097, gameTitleSizeNarrow = 0.054, systemtitle_size_3 = 0.066 } }
+

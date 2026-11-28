@@ -1,0 +1,467 @@
+[view.gallerylist-gamelist]
+name = { en = "Gamelist" }
+
+[[view.gallerylist-gamelist.systems.el]]
+id = "background"
+kind = "image"
+src = "core/images/pixel.png"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+tint = "$bgColor"
+z = 0
+
+[[view.gallerylist-gamelist.systems.el]]
+id = "help"
+kind = "hints"
+rect = { h = "$help_rect_h", w = 0.925, x = 0.06, y = "$help_rect_y" }
+align = "left"
+badge = "$mutedColor"
+color = "$mutedColor"
+when = { aspect = ["classic"] }
+z = 995
+
+[[view.gallerylist-gamelist.systems.el]]
+id = "help-square"
+kind = "hints"
+rect = { h = "$help_rect_h", w = 0.925, x = 0.06, y = "$help_rect_y" }
+align = "left"
+badge = "$mutedColor"
+color = "$mutedColor"
+when = { aspect = ["square"] }
+z = 995
+
+[[view.gallerylist-gamelist.systems.el]]
+id = "help-wide"
+kind = "hints"
+rect = { h = "$help_rect_h_2", w = 0.925, x = 0.06, y = "$help_rect_y_2" }
+align = "left"
+badge = "$mutedColor"
+color = "$mutedColor"
+when = { aspect = ["wide"] }
+z = 995
+
+[[view.gallerylist-gamelist.systems.el]]
+id = "clock"
+kind = "status"
+rect = { h = "$clock_rect_h", w = 0.2, x = 0.74, y = "$clock_rect_y" }
+color = "$mutedColor"
+z = 996
+
+[[view.gallerylist-gamelist.systems.el]]
+id = "systemtitle"
+kind = "text"
+text = "${system.name}"
+rect = { h = 0.125, w = 0.47, x = 0.47, y = 0.51 }
+anchor = "bottom-left"
+color = "$titleColor"
+font = "core/fonts/GoogleSansFlex-DisplayLight.ttf"
+line = 1.12
+size = "$systemtitle_size_2"
+valign = "bottom"
+when = { aspect = ["classic", "square"], collection = false }
+wrap = true
+z = 160
+
+[[view.gallerylist-gamelist.systems.el]]
+id = "systemtitle-wide"
+kind = "text"
+text = "${system.name}"
+rect = { h = 0.135, w = 0.53, x = 0.41, y = 0.545 }
+anchor = "bottom-left"
+color = "$titleColor"
+font = "core/fonts/GoogleSansFlex-DisplayLight.ttf"
+size = "$systemtitle_size_3"
+valign = "bottom"
+when = { aspect = ["wide"], collection = false }
+wrap = false
+z = 160
+
+[[view.gallerylist-gamelist.systems.el]]
+id = "autocollectiontitle"
+kind = "text"
+text = "${system.name}"
+rect = { h = 0.125, w = 0.47, x = 0.47, y = 0.51 }
+anchor = "bottom-left"
+color = "$titleColor"
+font = "core/fonts/GoogleSansFlex-DisplayLight.ttf"
+line = 1.12
+size = "$systemtitle_size_2"
+valign = "bottom"
+when = { aspect = ["classic", "square"], collection = true }
+wrap = true
+z = 160
+
+[[view.gallerylist-gamelist.systems.el]]
+id = "autocollectiontitle-wide"
+kind = "text"
+text = "${system.name}"
+rect = { h = 0.135, w = 0.53, x = 0.41, y = 0.545 }
+anchor = "bottom-left"
+color = "$titleColor"
+font = "core/fonts/GoogleSansFlex-DisplayLight.ttf"
+size = "$systemtitle_size_3"
+valign = "bottom"
+when = { aspect = ["wide"], collection = true }
+wrap = false
+z = 160
+
+[[view.gallerylist-gamelist.systems.el]]
+id = "description"
+kind = "text"
+text = "$description_text"
+rect = { h = "$description_rect_h_5", w = "$description_rect_w_2", x = "$description_rect_x", y = "$description_rect_y_6" }
+color = "$textColor"
+font = "core/fonts/GoogleSansFlex-Regular.ttf"
+line = 1.55
+size = "$sysDescSize"
+wrap = true
+z = 100
+
+[[view.gallerylist-gamelist.systems.el]]
+id = "gamecount"
+kind = "text"
+text = "${system.games}"
+rect = { h = 0.04, w = "$description_rect_w_2", x = "$description_rect_x", y = 0.865 }
+anchor = "left"
+color = "$mutedColor"
+font = "core/fonts/AtelierCaps-Regular.ttf"
+opacity = "$gamecount_opacity"
+size = "$capsSize"
+upper = true
+valign = "middle"
+wrap = "$gamecount_wrap"
+z = 160
+
+[[view.gallerylist-gamelist.systems.el]]
+id = "systemlist"
+kind = "list"
+rect = { h = 0.65, w = "$gamelisttextlist_rect_w", x = 0.06, y = 0.175 }
+color = "$listColor"
+font = "core/fonts/GoogleSansFlex-Regular.ttf"
+radius = 0.0
+row = "$gamelisttextlist_row"
+scroll = "center"
+selected = { color = "$titleColor", fill = "$accentColor" }
+size = "$listSize"
+z = 120
+
+[[view.gallerylist-gamelist.systems.el]]
+id = "systemart"
+kind = "image"
+src = "$systemart_src"
+rect = { h = "$systemart_rect_h", w = "$systemart_rect_w", x = "$description_rect_x", y = "$systemart_rect_y" }
+anchor = "bottom-left"
+align = "left"
+opacity = 0.90196
+tint = "$systemart_tint"
+z = 160
+
+[[view.gallerylist-gamelist.systems.el]]
+id = "captionrule"
+kind = "image"
+src = "core/images/pixel.png"
+rect = { h = 0.0016, w = "$captionrule_rect_w", x = "$captionrule_rect_x", y = "$captionrule_rect_y_3" }
+anchor = "left"
+fit = "stretch"
+tint = "$accentColor"
+z = 160
+
+[[view.gallerylist-gamelist.systems.el]]
+id = "roomlight"
+kind = "image"
+src = "core/images/ambient-room.png"
+rect = { h = 0.7, w = 0.4413, x = 0.5615, y = 0.2775 }
+anchor = "center"
+fit = "stretch"
+opacity = "$roomlight_opacity"
+tint = "#333333FF"
+when = { aspect = ["classic"] }
+z = 84
+
+[[view.gallerylist-gamelist.systems.el]]
+id = "roomlight-square"
+kind = "image"
+src = "core/images/ambient-room.png"
+rect = { h = 0.7, w = 0.4413, x = 0.5615, y = 0.2775 }
+anchor = "center"
+fit = "stretch"
+opacity = "$roomlight_opacity"
+tint = "#333333FF"
+when = { aspect = ["square"] }
+z = 84
+
+[[view.gallerylist-gamelist.systems.el]]
+id = "roomlight-wide"
+kind = "image"
+src = "core/images/ambient-room.png"
+rect = { h = 0.8, w = 0.3961, x = 0.4886, y = 0.2925 }
+anchor = "center"
+fit = "stretch"
+opacity = "$roomlight_opacity"
+tint = "#333333FF"
+when = { aspect = ["wide"] }
+z = 84
+
+[[view.gallerylist-gamelist.systems.el]]
+id = "caption"
+kind = "text"
+text = "$caption_text"
+rect = { h = 0.04, w = 0.435, x = 0.505, y = 0.545 }
+anchor = "left"
+color = "#C9AB79FF"
+font = "core/fonts/AtelierCaps-Medium.ttf"
+opacity = "$caption_opacity"
+size = 0.019
+upper = true
+valign = "top"
+z = 160
+
+[[view.gallerylist-gamelist.systems.el]]
+id = "releaseyear"
+kind = "text"
+text = "$releaseyear_text"
+rect = { h = 0.25, w = 0.47, x = 0.94, y = 0.2775 }
+anchor = "right"
+align = "right"
+color = "#EFE9DF12"
+font = "core/fonts/GoogleSansFlex-DisplayLight.ttf"
+opacity = "$releaseyear_opacity"
+size = 0.18
+z = 144
+
+[[view.gallerylist-gamelist.games.el]]
+id = "background"
+kind = "image"
+src = "core/images/pixel.png"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+tint = "$bgColor"
+z = 0
+
+[[view.gallerylist-gamelist.games.el]]
+id = "help"
+kind = "hints"
+rect = { h = "$help_rect_h", w = 0.925, x = 0.06, y = "$help_rect_y" }
+align = "left"
+badge = "$mutedColor"
+color = "$mutedColor"
+when = { aspect = ["classic"] }
+z = 995
+
+[[view.gallerylist-gamelist.games.el]]
+id = "help-square"
+kind = "hints"
+rect = { h = "$help_rect_h", w = 0.925, x = 0.06, y = "$help_rect_y" }
+align = "left"
+badge = "$mutedColor"
+color = "$mutedColor"
+when = { aspect = ["square"] }
+z = 995
+
+[[view.gallerylist-gamelist.games.el]]
+id = "help-wide"
+kind = "hints"
+rect = { h = "$help_rect_h_2", w = 0.925, x = 0.06, y = "$help_rect_y_2" }
+align = "left"
+badge = "$mutedColor"
+color = "$mutedColor"
+when = { aspect = ["wide"] }
+z = 995
+
+[[view.gallerylist-gamelist.games.el]]
+id = "clock"
+kind = "status"
+rect = { h = "$clock_rect_h", w = 0.2, x = 0.74, y = "$clock_rect_y" }
+color = "$mutedColor"
+z = 996
+
+[[view.gallerylist-gamelist.games.el]]
+id = "header"
+kind = "text"
+text = "${system.name}"
+rect = { h = 0.04, w = "$header_rect_w", x = "$header_rect_x", y = 0.085 }
+anchor = "left"
+color = "$mutedColor"
+font = "core/fonts/AtelierCaps-Medium.ttf"
+opacity = "$header_opacity"
+size = "$capsSize"
+upper = true
+valign = "$header_valign"
+wrap = "$gamecount_wrap"
+z = 160
+
+[[view.gallerylist-gamelist.games.el]]
+id = "headerart"
+kind = "image"
+src = "systems/controllers/${system}.svg"
+rect = { h = 0.04, w = "$headerart_rect_w", x = "$headerart_rect_x", y = 0.085 }
+anchor = "right"
+align = "right"
+tint = "$textColor"
+z = 160
+
+[[view.gallerylist-gamelist.games.el]]
+id = "gamelistinfo"
+kind = "text"
+text = "${list.index} / ${list.total}"
+rect = { h = 0.04, w = "$gamelistinfo_rect_w_2", x = 0.94, y = "$gamelistinfo_rect_y" }
+anchor = "right"
+align = "right"
+color = "$mutedColor"
+font = "core/fonts/AtelierCaps-Regular.ttf"
+size = "$capsSize"
+z = 180
+
+[[view.gallerylist-gamelist.games.el]]
+id = "gamelistcarousel"
+kind = "carousel"
+of = "games"
+axis = "horizontal"
+visible = "$systemcarousel_visible"
+rect = { h = 0.5, w = 1.0, x = 0.0, y = 0.15 }
+item = { h = 0.3, image = ["game.cover"], text = "${item.name}", w = "$gamelistcarousel_item_w" }
+loop = true
+opacity = 0.6
+selected = { opacity = 1.0, scale = 1.22 }
+z = 200
+
+[[view.gallerylist-gamelist.games.el]]
+id = "gametitle"
+kind = "text"
+text = "${game.name}"
+rect = { h = 0.1, w = "$gametitle_rect_w", x = 0.5, y = 0.735 }
+anchor = "center"
+align = "center"
+color = "$titleColor"
+font = "core/fonts/GoogleSansFlex-DisplayLight.ttf"
+size = "$galleryTitleSize"
+valign = "top"
+z = 160
+
+[[view.gallerylist-gamelist.games.el]]
+id = "genre"
+kind = "text"
+text = "${game.genre}"
+rect = { h = 0.04, w = "$genre_rect_w_2", x = 0.5, y = 0.672 }
+anchor = "center"
+align = "center"
+color = "$accentColor"
+font = "core/fonts/AtelierCaps-Medium.ttf"
+size = "$capsSize"
+upper = true
+valign = "$header_valign"
+wrap = "$gamecount_wrap"
+z = 160
+
+[[view.gallerylist-gamelist.games.el]]
+id = "developer"
+kind = "text"
+text = "${game.developer}"
+rect = { h = 0.04, w = "$developer_rect_w_3", x = 0.5, y = 0.838 }
+anchor = "center"
+align = "center"
+color = "$titleColor"
+font = "core/fonts/GoogleSansFlex-Regular.ttf"
+size = "$valueSize"
+valign = "top"
+z = 160
+
+[[view.gallerylist-gamelist.games.el]]
+id = "labelreleased"
+kind = "text"
+text = "Lançamento"
+rect = { h = 0.03, w = "$labelreleased_rect_w_3", x = "$labelreleased_rect_x_2", y = 0.805 }
+anchor = "center"
+align = "center"
+color = "$mutedColor"
+font = "core/fonts/AtelierCaps-Medium.ttf"
+size = "$labelSize"
+upper = true
+z = 160
+
+[[view.gallerylist-gamelist.games.el]]
+id = "labeldeveloper"
+kind = "text"
+text = "Desenvolvedora"
+rect = { h = 0.03, w = "$developer_rect_w_3", x = 0.5, y = 0.805 }
+anchor = "center"
+align = "center"
+color = "$mutedColor"
+font = "core/fonts/AtelierCaps-Medium.ttf"
+size = "$labelSize"
+upper = true
+z = 160
+
+[[view.gallerylist-gamelist.games.el]]
+id = "labelplayers"
+kind = "text"
+text = "Jogadores"
+rect = { h = 0.03, w = "$labelreleased_rect_w_3", x = "$labelplayers_rect_x_3", y = 0.805 }
+anchor = "center"
+align = "center"
+color = "$mutedColor"
+font = "core/fonts/AtelierCaps-Medium.ttf"
+size = "$labelSize"
+upper = true
+z = 160
+
+[[view.gallerylist-gamelist.games.el]]
+id = "players"
+kind = "text"
+text = "${game.players.count}"
+rect = { h = 0.04, w = "$labelreleased_rect_w_3", x = "$labelplayers_rect_x_3", y = 0.838 }
+anchor = "center"
+align = "center"
+color = "$titleColor"
+font = "core/fonts/GoogleSansFlex-Regular.ttf"
+size = "$valueSize"
+z = 160
+
+[[view.gallerylist-gamelist.games.el]]
+id = "releasedate"
+kind = "text"
+text = "${game.year}"
+rect = { h = 0.04, w = "$labelreleased_rect_w_3", x = "$labelreleased_rect_x_2", y = 0.838 }
+anchor = "center"
+align = "center"
+color = "$titleColor"
+font = "core/fonts/GoogleSansFlex-Regular.ttf"
+size = "$valueSize"
+z = 160
+
+[[view.gallerylist-gamelist.games.el]]
+id = "atmosphere"
+kind = "image"
+src = "game.screenshot"
+rect = { h = 1.0, w = 1.0, x = 0.5, y = 0.5 }
+anchor = "center"
+fit = "cover"
+opacity = "$atmosphereOpacity"
+z = 8
+
+# Detalhes: a tela de jogos com a capa, a ficha e os botões no lugar da lista.
+[view.gallerylist-gamelist.details]
+base = "games"
+remove = ["gamelistcarousel", "gamelistinfo"]
+
+[[view.gallerylist-gamelist.details.el]]
+id = "fundo-ficha"
+kind = "rect"
+rect = { h = 0.53, w = 0.97, x = 0.015, y = 0.135 }
+fill = "#00000099"
+radius = 0.012
+z = 899
+
+[[view.gallerylist-gamelist.details.el]]
+id = "capa"
+kind = "image"
+src = ["game.cover", "game.screenshot"]
+rect = { h = 0.42, w = 0.94, x = 0.03, y = 0.15 }
+radius = 0.01
+z = 900
+
+[[view.gallerylist-gamelist.details.el]]
+id = "botoes"
+kind = "actions"
+rect = { h = 0.05, w = 0.94, x = 0.03, y = 0.59 }
+z = 900
