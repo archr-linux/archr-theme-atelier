@@ -1,5 +1,4 @@
-# Convertido do tema do EmulationStation "atelier-es-de" pelo archr-es2theme.
-# Veja CONVERSAO.md: o que virou o quê e o que ficou de fora.
+# Atelier, by gerrykeys (MIT), for ES-DE; converted for the Arch R launcher.
 include = ["parts/vars.toml", "parts/systems-1.toml", "parts/systems-2.toml", "parts/systems-3.toml", "parts/systems-4.toml", "parts/options.toml", "parts/view-index-gamelist.toml", "parts/view-indexstill-gamelist.toml", "parts/view-indexcompact-gamelist.toml", "parts/view-indexcompactstill-gamelist.toml", "parts/view-typographic-gamelist.toml", "parts/view-gallery-gamelist.toml", "parts/view-grid-gamelist.toml", "parts/view-indexnames-gamelist.toml", "parts/view-indexstillnames-gamelist.toml", "parts/view-indexcompactnames-gamelist.toml", "parts/view-indexcompactstillnames-gamelist.toml", "parts/view-typographicnames-gamelist.toml", "parts/view-gallerynames-gamelist.toml", "parts/view-gridnames-gamelist.toml", "parts/view-indexlist-gamelist.toml", "parts/view-indexstilllist-gamelist.toml", "parts/view-indexcompactlist-gamelist.toml", "parts/view-indexcompactstilllist-gamelist.toml", "parts/view-typographiclist-gamelist.toml", "parts/view-gallerylist-gamelist.toml", "parts/view-gridlist-gamelist.toml"]
 name = "Atelier"
 default_view = "index-gamelist"
