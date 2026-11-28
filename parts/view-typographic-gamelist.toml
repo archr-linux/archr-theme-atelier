@@ -1,5 +1,5 @@
 [view.typographic-gamelist]
-name = { en = "Gamelist" }
+name = { en = "Typographic", pt_BR = "Tipográfico" }
 
 [[view.typographic-gamelist.systems.el]]
 id = "help"
@@ -165,11 +165,9 @@ z = 160
 
 [[view.typographic-gamelist.games.el]]
 id = "background"
-kind = "image"
-src = "core/images/pixel.png"
+kind = "rect"
 rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
-fit = "stretch"
-tint = "$bgColor"
+fill = "$bgColor"
 z = 0
 
 [[view.typographic-gamelist.games.el]]
@@ -305,12 +303,10 @@ z = 160
 
 [[view.typographic-gamelist.games.el]]
 id = "captionrule"
-kind = "image"
-src = "core/images/pixel.png"
+kind = "rect"
 rect = { h = 0.0016, w = "$captionrule_rect_w", x = "$captionrule_rect_x", y = 0.442 }
 anchor = "left"
-fit = "stretch"
-tint = "$accentColor"
+fill = "$accentColor"
 z = 160
 
 [[view.typographic-gamelist.games.el]]
@@ -472,12 +468,10 @@ z = 160
 
 [[view.typographic-gamelist.games.el]]
 id = "statsrule-wide"
-kind = "image"
-src = "core/images/pixel.png"
+kind = "rect"
 rect = { h = 0.0012, w = 0.53, x = 0.41, y = 0.625 }
 anchor = "left"
-fit = "stretch"
-tint = "$faintColor"
+fill = "$faintColor"
 when = { aspect = ["wide"] }
 z = 160
 

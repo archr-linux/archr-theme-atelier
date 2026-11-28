@@ -1,5 +1,5 @@
 [view.typographicnames-gamelist]
-name = { en = "Gamelist" }
+name = { en = "Typographic · names", pt_BR = "Tipográfico · nomes" }
 
 [[view.typographicnames-gamelist.systems.el]]
 id = "help"
@@ -115,12 +115,10 @@ z = 80
 
 [[view.typographicnames-gamelist.systems.el]]
 id = "selectednameveil"
-kind = "image"
-src = "core/images/pixel.png"
+kind = "rect"
 rect = { h = "$selectednameveil_rect_h", w = "$selectednameveil_rect_w", x = 0.5, y = "$selectednameveil_rect_y" }
 anchor = "center"
-fit = "stretch"
-tint = "$bgColor"
+fill = "$bgColor"
 z = 82
 
 [[view.typographicnames-gamelist.systems.el]]
@@ -175,11 +173,9 @@ z = 160
 
 [[view.typographicnames-gamelist.games.el]]
 id = "background"
-kind = "image"
-src = "core/images/pixel.png"
+kind = "rect"
 rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
-fit = "stretch"
-tint = "$bgColor"
+fill = "$bgColor"
 z = 0
 
 [[view.typographicnames-gamelist.games.el]]
@@ -315,12 +311,10 @@ z = 160
 
 [[view.typographicnames-gamelist.games.el]]
 id = "captionrule"
-kind = "image"
-src = "core/images/pixel.png"
+kind = "rect"
 rect = { h = 0.0016, w = "$captionrule_rect_w", x = "$captionrule_rect_x", y = 0.442 }
 anchor = "left"
-fit = "stretch"
-tint = "$accentColor"
+fill = "$accentColor"
 z = 160
 
 [[view.typographicnames-gamelist.games.el]]
@@ -482,12 +476,10 @@ z = 160
 
 [[view.typographicnames-gamelist.games.el]]
 id = "statsrule-wide"
-kind = "image"
-src = "core/images/pixel.png"
+kind = "rect"
 rect = { h = 0.0012, w = 0.53, x = 0.41, y = 0.625 }
 anchor = "left"
-fit = "stretch"
-tint = "$faintColor"
+fill = "$faintColor"
 when = { aspect = ["wide"] }
 z = 160
 

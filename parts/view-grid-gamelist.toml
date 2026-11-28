@@ -1,5 +1,5 @@
 [view.grid-gamelist]
-name = { en = "Gamelist" }
+name = { en = "Grid", pt_BR = "Grade" }
 
 [[view.grid-gamelist.systems.el]]
 id = "help"
@@ -165,11 +165,9 @@ z = 160
 
 [[view.grid-gamelist.games.el]]
 id = "background"
-kind = "image"
-src = "core/images/pixel.png"
+kind = "rect"
 rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
-fit = "stretch"
-tint = "$bgColor"
+fill = "$bgColor"
 z = 0
 
 [[view.grid-gamelist.games.el]]
@@ -237,13 +235,11 @@ z = 88
 
 [[view.grid-gamelist.games.el]]
 id = "mediamatte"
-kind = "image"
-src = "core/images/pixel.png"
+kind = "rect"
 rect = { h = "$mediamatte_rect_h_2", w = "$mediamatte_rect_w_2", x = "$mediaambient_rect_x_2", y = "$mediaambient_rect_y_3" }
 anchor = "center"
-fit = "stretch"
+fill = "$surfaceColor"
 radius = "$mediamatte_radius"
-tint = "$surfaceColor"
 z = 96
 
 [[view.grid-gamelist.games.el]]
@@ -303,12 +299,10 @@ z = 160
 
 [[view.grid-gamelist.games.el]]
 id = "captionrule"
-kind = "image"
-src = "core/images/pixel.png"
+kind = "rect"
 rect = { h = 0.0016, w = "$captionrule_rect_w", x = "$captionrule_rect_x_2", y = "$captionrule_rect_y_2" }
 anchor = "left"
-fit = "stretch"
-tint = "$accentColor"
+fill = "$accentColor"
 z = 160
 
 [[view.grid-gamelist.games.el]]

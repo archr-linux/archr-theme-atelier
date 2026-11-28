@@ -1,5 +1,5 @@
 [view.gallery-gamelist]
-name = { en = "Gamelist" }
+name = { en = "Gallery", pt_BR = "Galeria" }
 
 [[view.gallery-gamelist.systems.el]]
 id = "help"
@@ -165,11 +165,9 @@ z = 160
 
 [[view.gallery-gamelist.games.el]]
 id = "background"
-kind = "image"
-src = "core/images/pixel.png"
+kind = "rect"
 rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
-fit = "stretch"
-tint = "$bgColor"
+fill = "$bgColor"
 z = 0
 
 [[view.gallery-gamelist.games.el]]

@@ -1,13 +1,11 @@
 [view.gallerylist-gamelist]
-name = { en = "Gamelist" }
+name = { en = "Gallery · list", pt_BR = "Galeria · lista" }
 
 [[view.gallerylist-gamelist.systems.el]]
 id = "background"
-kind = "image"
-src = "core/images/pixel.png"
+kind = "rect"
 rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
-fit = "stretch"
-tint = "$bgColor"
+fill = "$bgColor"
 z = 0
 
 [[view.gallerylist-gamelist.systems.el]]
@@ -158,12 +156,10 @@ z = 160
 
 [[view.gallerylist-gamelist.systems.el]]
 id = "captionrule"
-kind = "image"
-src = "core/images/pixel.png"
+kind = "rect"
 rect = { h = 0.0016, w = "$captionrule_rect_w", x = "$captionrule_rect_x", y = "$captionrule_rect_y_3" }
 anchor = "left"
-fit = "stretch"
-tint = "$accentColor"
+fill = "$accentColor"
 z = 160
 
 [[view.gallerylist-gamelist.systems.el]]
@@ -231,11 +227,9 @@ z = 144
 
 [[view.gallerylist-gamelist.games.el]]
 id = "background"
-kind = "image"
-src = "core/images/pixel.png"
+kind = "rect"
 rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
-fit = "stretch"
-tint = "$bgColor"
+fill = "$bgColor"
 z = 0
 
 [[view.gallerylist-gamelist.games.el]]
