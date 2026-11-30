@@ -4,39 +4,167 @@ name = { en = "Gallery", pt_BR = "Galeria" }
 [[view.gallery-gamelist.systems.el]]
 id = "help"
 kind = "hints"
-rect = { h = "$help_rect_h", w = 0.925, x = 0.06, y = "$help_rect_y" }
+rect = { h = "$help_rect_h", w = 0.94, x = 0.06, y = "$help_rect_y" }
 align = "left"
 badge = "$mutedColor"
 color = "$mutedColor"
+font = "core/fonts/AtelierCaps-Regular.ttf"
+gap = 0.017
+icon_gap = 0.0055
+icons = "_esde/help"
+size = "$help_size"
+upper = true
 when = { aspect = ["classic"] }
 z = 995
 
 [[view.gallery-gamelist.systems.el]]
 id = "help-square"
 kind = "hints"
-rect = { h = "$help_rect_h", w = 0.925, x = 0.06, y = "$help_rect_y" }
+rect = { h = "$help_rect_h", w = 0.94, x = 0.06, y = "$help_rect_y" }
 align = "left"
 badge = "$mutedColor"
 color = "$mutedColor"
+font = "core/fonts/AtelierCaps-Regular.ttf"
+gap = 0.017
+icon_gap = 0.0055
+icons = "_esde/help"
+size = "$help_size"
+upper = true
 when = { aspect = ["square"] }
 z = 995
 
 [[view.gallery-gamelist.systems.el]]
 id = "help-wide"
 kind = "hints"
-rect = { h = "$help_rect_h_2", w = 0.925, x = 0.06, y = "$help_rect_y_2" }
+rect = { h = "$help_rect_h_2", w = 0.94, x = 0.06, y = "$help_rect_y_2" }
 align = "left"
 badge = "$mutedColor"
 color = "$mutedColor"
+font = "core/fonts/AtelierCaps-Regular.ttf"
+gap = 0.017
+icon_gap = 0.0055
+icons = "_esde/help"
+size = "$help_size_2"
+upper = true
 when = { aspect = ["wide"] }
 z = 995
 
 [[view.gallery-gamelist.systems.el]]
-id = "clock"
-kind = "status"
-rect = { h = "$clock_rect_h", w = 0.2, x = 0.74, y = "$clock_rect_y" }
+id = "systemstatus"
+kind = "systemstatus"
+rect = { h = 0.035, w = 0.3, x = "$systemstatus_rect_x", y = 0.0675 }
+align = "right"
 color = "$mutedColor"
+entries = ["bluetooth", "battery"]
+font = "core/fonts/AtelierCaps-Regular.ttf"
+icons = "_esde/status"
+when = { aspect = ["classic"] }
 z = 996
+
+[[view.gallery-gamelist.systems.el]]
+id = "systemstatus-square"
+kind = "systemstatus"
+rect = { h = 0.035, w = 0.3, x = "$systemstatus_rect_x", y = 0.0675 }
+align = "right"
+color = "$mutedColor"
+entries = ["bluetooth", "battery"]
+font = "core/fonts/AtelierCaps-Regular.ttf"
+icons = "_esde/status"
+when = { aspect = ["square"] }
+z = 996
+
+[[view.gallery-gamelist.systems.el]]
+id = "systemstatus-wide"
+kind = "systemstatus"
+rect = { h = 0.035, w = 0.3, x = "$systemstatus_rect_x_2", y = 0.0675 }
+align = "right"
+color = "$mutedColor"
+entries = ["bluetooth", "battery"]
+font = "core/fonts/AtelierCaps-Regular.ttf"
+icons = "_esde/status"
+when = { aspect = ["wide"] }
+z = 996
+
+[[view.gallery-gamelist.systems.el]]
+id = "systemstatuswifi"
+kind = "systemstatus"
+rect = { h = 0.035, w = 0.3, x = "$systemstatuswifi_rect_x", y = 0.0675 }
+align = "right"
+color = "$mutedColor"
+entries = ["wifi"]
+font = "core/fonts/AtelierCaps-Regular.ttf"
+icons = "_esde/status"
+when = { aspect = ["classic"] }
+z = 996
+
+[[view.gallery-gamelist.systems.el]]
+id = "systemstatuswifi-square"
+kind = "systemstatus"
+rect = { h = 0.035, w = 0.3, x = "$systemstatuswifi_rect_x", y = 0.0675 }
+align = "right"
+color = "$mutedColor"
+entries = ["wifi"]
+font = "core/fonts/AtelierCaps-Regular.ttf"
+icons = "_esde/status"
+when = { aspect = ["square"] }
+z = 996
+
+[[view.gallery-gamelist.systems.el]]
+id = "systemstatuswifi-wide"
+kind = "systemstatus"
+rect = { h = 0.035, w = 0.3, x = "$systemstatuswifi_rect_x_2", y = 0.0675 }
+align = "right"
+color = "$mutedColor"
+entries = ["wifi"]
+font = "core/fonts/AtelierCaps-Regular.ttf"
+icons = "_esde/status"
+when = { aspect = ["wide"] }
+z = 996
+
+[[view.gallery-gamelist.systems.el]]
+id = "clock"
+kind = "text"
+text = "${clock}"
+rect = { h = "$clock_rect_h", w = "$clock_rect_w", x = 0.94, y = 0.085 }
+anchor = "right"
+align = "right"
+color = "$mutedColor"
+fit_text = "shrink"
+font = "core/fonts/AtelierCaps-Regular.ttf"
+long_text = "ellipsis"
+size = "$statusSize"
+when = { aspect = ["classic"] }
+z = 320
+
+[[view.gallery-gamelist.systems.el]]
+id = "clock-square"
+kind = "text"
+text = "${clock}"
+rect = { h = "$clock_rect_h", w = "$clock_rect_w", x = 0.94, y = 0.085 }
+anchor = "right"
+align = "right"
+color = "$mutedColor"
+fit_text = "shrink"
+font = "core/fonts/AtelierCaps-Regular.ttf"
+long_text = "ellipsis"
+size = "$statusSize"
+when = { aspect = ["square"] }
+z = 320
+
+[[view.gallery-gamelist.systems.el]]
+id = "clock-wide"
+kind = "text"
+text = "${clock}"
+rect = { h = "$clock_rect_h", w = "$clock_rect_w_2", x = 0.94, y = 0.085 }
+anchor = "right"
+align = "right"
+color = "$mutedColor"
+fit_text = "shrink"
+font = "core/fonts/AtelierCaps-Regular.ttf"
+long_text = "ellipsis"
+size = "$statusSize"
+when = { aspect = ["wide"] }
+z = 320
 
 [[view.gallery-gamelist.systems.el]]
 id = "systemtitle"
@@ -48,6 +176,7 @@ align = "center"
 color = "$titleColor"
 font = "core/fonts/GoogleSansFlex-DisplayLight.ttf"
 line = 1.12
+long_text = "clip"
 size = "$systemtitle_size"
 valign = "bottom"
 when = { collection = false }
@@ -64,10 +193,27 @@ align = "center"
 color = "$titleColor"
 font = "core/fonts/GoogleSansFlex-DisplayLight.ttf"
 line = 1.12
+long_text = "clip"
 size = "$systemtitle_size"
 valign = "bottom"
 when = { collection = true }
 wrap = true
+z = 160
+
+[[view.gallery-gamelist.systems.el]]
+id = "caption"
+kind = "text"
+text = "$caption_text"
+rect = { h = 0.04, w = "$systemtitle_rect_w", x = 0.5, y = "$caption_rect_y" }
+anchor = "center"
+align = "center"
+color = "$accentColor"
+font = "core/fonts/AtelierCaps-Medium.ttf"
+long_text = "$caption_long_text"
+size = "$capsSize"
+upper = true
+valign = "middle"
+wrap = "$caption_wrap"
 z = 160
 
 [[view.gallery-gamelist.systems.el]]
@@ -78,8 +224,10 @@ rect = { h = 0.095, w = "$description_rect_w", x = 0.5, y = "$description_rect_y
 anchor = "top"
 align = "center"
 color = "$textColor"
+container = { delay = 6.0, reset = 8.0, speed = 0.7 }
 font = "core/fonts/GoogleSansFlex-Regular.ttf"
 line = 1.55
+long_text = "roll"
 size = "$sysDescSize"
 wrap = true
 z = 160
@@ -93,11 +241,12 @@ anchor = "center"
 align = "center"
 color = "$mutedColor"
 font = "core/fonts/AtelierCaps-Regular.ttf"
+long_text = "$caption_long_text"
 opacity = "$gamecount_opacity"
 size = "$capsSize"
 upper = true
 valign = "middle"
-wrap = "$gamecount_wrap"
+wrap = "$caption_wrap"
 z = 160
 
 [[view.gallery-gamelist.systems.el]]
@@ -105,13 +254,22 @@ id = "systemcarousel"
 kind = "carousel"
 of = "systems"
 axis = "horizontal"
-visible = "$systemcarousel_visible"
+visible = 6
 rect = { h = 1.0, w = 1.0, x = 0.0, y = "$systemcarousel_rect_y" }
-item = { h = "$systemcarousel_item_h", image = ["system.logo", "system.image"], text = "${item.name}", w = "$systemcarousel_item_w" }
+item = { color = "$titleColor", font = "core/fonts/GoogleSansFlex-DisplayLight.ttf", h = "$systemcarousel_item_h", image = ["system.logo", "systems/controllers/custom-collections.svg"], size = 0.085, text = "${item.name}", tint = "$artColor", w = "$systemcarousel_item_w", wrap = true }
 loop = true
 opacity = 0.28
-selected = { opacity = 1.0, scale = "$systemcarousel_selected_scale" }
+repeat = true
+selected = { margins = ["$systemcarousel_selected_margins_0", "$systemcarousel_selected_margins_0"], opacity = 1.0, scale = "$systemcarousel_selected_scale" }
+spacing = "$systemcarousel_spacing"
 z = 80
+
+[[view.gallery-gamelist.systems.el]]
+id = "systemcarousel-2"
+kind = "rect"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fill = "$bgColor"
+z = 79
 
 [[view.gallery-gamelist.systems.el]]
 id = "roomlight"
@@ -121,7 +279,7 @@ rect = { h = 0.85, w = 0.95, x = 0.5, y = 0.31 }
 anchor = "center"
 fit = "stretch"
 opacity = "$roomlight_opacity"
-tint = "#333333FF"
+tint = "$roomlight_tint"
 when = { aspect = ["classic"] }
 z = 84
 
@@ -149,20 +307,6 @@ tint = "#333333FF"
 when = { aspect = ["wide"] }
 z = 84
 
-[[view.gallery-gamelist.systems.el]]
-id = "caption"
-kind = "text"
-text = "$caption_text"
-rect = { h = 0.04, w = 0.9, x = 0.5, y = 0.695 }
-anchor = "center"
-align = "center"
-color = "#C9AB79FF"
-font = "core/fonts/AtelierCaps-Medium.ttf"
-opacity = "$caption_opacity"
-size = 0.019
-upper = true
-z = 160
-
 [[view.gallery-gamelist.games.el]]
 id = "background"
 kind = "rect"
@@ -173,39 +317,167 @@ z = 0
 [[view.gallery-gamelist.games.el]]
 id = "help"
 kind = "hints"
-rect = { h = "$help_rect_h", w = 0.925, x = 0.06, y = "$help_rect_y" }
+rect = { h = "$help_rect_h", w = 0.94, x = 0.06, y = "$help_rect_y" }
 align = "left"
 badge = "$mutedColor"
 color = "$mutedColor"
+font = "core/fonts/AtelierCaps-Regular.ttf"
+gap = 0.017
+icon_gap = 0.0055
+icons = "_esde/help"
+size = "$help_size"
+upper = true
 when = { aspect = ["classic"] }
 z = 995
 
 [[view.gallery-gamelist.games.el]]
 id = "help-square"
 kind = "hints"
-rect = { h = "$help_rect_h", w = 0.925, x = 0.06, y = "$help_rect_y" }
+rect = { h = "$help_rect_h", w = 0.94, x = 0.06, y = "$help_rect_y" }
 align = "left"
 badge = "$mutedColor"
 color = "$mutedColor"
+font = "core/fonts/AtelierCaps-Regular.ttf"
+gap = 0.017
+icon_gap = 0.0055
+icons = "_esde/help"
+size = "$help_size"
+upper = true
 when = { aspect = ["square"] }
 z = 995
 
 [[view.gallery-gamelist.games.el]]
 id = "help-wide"
 kind = "hints"
-rect = { h = "$help_rect_h_2", w = 0.925, x = 0.06, y = "$help_rect_y_2" }
+rect = { h = "$help_rect_h_2", w = 0.94, x = 0.06, y = "$help_rect_y_2" }
 align = "left"
 badge = "$mutedColor"
 color = "$mutedColor"
+font = "core/fonts/AtelierCaps-Regular.ttf"
+gap = 0.017
+icon_gap = 0.0055
+icons = "_esde/help"
+size = "$help_size_2"
+upper = true
 when = { aspect = ["wide"] }
 z = 995
 
 [[view.gallery-gamelist.games.el]]
-id = "clock"
-kind = "status"
-rect = { h = "$clock_rect_h", w = 0.2, x = 0.74, y = "$clock_rect_y" }
+id = "systemstatus"
+kind = "systemstatus"
+rect = { h = 0.035, w = 0.3, x = "$systemstatus_rect_x", y = 0.0675 }
+align = "right"
 color = "$mutedColor"
+entries = ["bluetooth", "battery"]
+font = "core/fonts/AtelierCaps-Regular.ttf"
+icons = "_esde/status"
+when = { aspect = ["classic"] }
 z = 996
+
+[[view.gallery-gamelist.games.el]]
+id = "systemstatus-square"
+kind = "systemstatus"
+rect = { h = 0.035, w = 0.3, x = "$systemstatus_rect_x", y = 0.0675 }
+align = "right"
+color = "$mutedColor"
+entries = ["bluetooth", "battery"]
+font = "core/fonts/AtelierCaps-Regular.ttf"
+icons = "_esde/status"
+when = { aspect = ["square"] }
+z = 996
+
+[[view.gallery-gamelist.games.el]]
+id = "systemstatus-wide"
+kind = "systemstatus"
+rect = { h = 0.035, w = 0.3, x = "$systemstatus_rect_x_2", y = 0.0675 }
+align = "right"
+color = "$mutedColor"
+entries = ["bluetooth", "battery"]
+font = "core/fonts/AtelierCaps-Regular.ttf"
+icons = "_esde/status"
+when = { aspect = ["wide"] }
+z = 996
+
+[[view.gallery-gamelist.games.el]]
+id = "systemstatuswifi"
+kind = "systemstatus"
+rect = { h = 0.035, w = 0.3, x = "$systemstatuswifi_rect_x", y = 0.0675 }
+align = "right"
+color = "$mutedColor"
+entries = ["wifi"]
+font = "core/fonts/AtelierCaps-Regular.ttf"
+icons = "_esde/status"
+when = { aspect = ["classic"] }
+z = 996
+
+[[view.gallery-gamelist.games.el]]
+id = "systemstatuswifi-square"
+kind = "systemstatus"
+rect = { h = 0.035, w = 0.3, x = "$systemstatuswifi_rect_x", y = 0.0675 }
+align = "right"
+color = "$mutedColor"
+entries = ["wifi"]
+font = "core/fonts/AtelierCaps-Regular.ttf"
+icons = "_esde/status"
+when = { aspect = ["square"] }
+z = 996
+
+[[view.gallery-gamelist.games.el]]
+id = "systemstatuswifi-wide"
+kind = "systemstatus"
+rect = { h = 0.035, w = 0.3, x = "$systemstatuswifi_rect_x_2", y = 0.0675 }
+align = "right"
+color = "$mutedColor"
+entries = ["wifi"]
+font = "core/fonts/AtelierCaps-Regular.ttf"
+icons = "_esde/status"
+when = { aspect = ["wide"] }
+z = 996
+
+[[view.gallery-gamelist.games.el]]
+id = "clock"
+kind = "text"
+text = "${clock}"
+rect = { h = "$clock_rect_h", w = "$clock_rect_w", x = 0.94, y = 0.085 }
+anchor = "right"
+align = "right"
+color = "$mutedColor"
+fit_text = "shrink"
+font = "core/fonts/AtelierCaps-Regular.ttf"
+long_text = "ellipsis"
+size = "$statusSize"
+when = { aspect = ["classic"] }
+z = 320
+
+[[view.gallery-gamelist.games.el]]
+id = "clock-square"
+kind = "text"
+text = "${clock}"
+rect = { h = "$clock_rect_h", w = "$clock_rect_w", x = 0.94, y = 0.085 }
+anchor = "right"
+align = "right"
+color = "$mutedColor"
+fit_text = "shrink"
+font = "core/fonts/AtelierCaps-Regular.ttf"
+long_text = "ellipsis"
+size = "$statusSize"
+when = { aspect = ["square"] }
+z = 320
+
+[[view.gallery-gamelist.games.el]]
+id = "clock-wide"
+kind = "text"
+text = "${clock}"
+rect = { h = "$clock_rect_h", w = "$clock_rect_w_2", x = 0.94, y = 0.085 }
+anchor = "right"
+align = "right"
+color = "$mutedColor"
+fit_text = "shrink"
+font = "core/fonts/AtelierCaps-Regular.ttf"
+long_text = "ellipsis"
+size = "$statusSize"
+when = { aspect = ["wide"] }
+z = 320
 
 [[view.gallery-gamelist.games.el]]
 id = "header"
@@ -214,18 +486,18 @@ text = "${system.name}"
 rect = { h = 0.04, w = "$header_rect_w", x = "$header_rect_x", y = 0.085 }
 anchor = "left"
 color = "$mutedColor"
+container = { delay = 2.5, speed = 0.7 }
 font = "core/fonts/AtelierCaps-Medium.ttf"
+long_text = "marquee"
 opacity = "$header_opacity"
 size = "$capsSize"
 upper = true
-valign = "$header_valign"
-wrap = "$gamecount_wrap"
 z = 160
 
 [[view.gallery-gamelist.games.el]]
 id = "headerart"
 kind = "image"
-src = "systems/controllers/${system}.svg"
+src = ["systems/controllers/${system}.svg", "systems/controllers/custom-collections.svg"]
 rect = { h = 0.04, w = "$headerart_rect_w", x = "$headerart_rect_x", y = 0.085 }
 anchor = "right"
 align = "right"
@@ -235,12 +507,13 @@ z = 160
 [[view.gallery-gamelist.games.el]]
 id = "gamelistinfo"
 kind = "text"
-text = "${list.index} / ${list.total}"
+text = " ${list.total}   ${system.favorites}"
 rect = { h = 0.04, w = "$gamelistinfo_rect_w_2", x = 0.94, y = "$gamelistinfo_rect_y" }
 anchor = "right"
 align = "right"
 color = "$mutedColor"
 font = "core/fonts/AtelierCaps-Regular.ttf"
+long_text = "ellipsis"
 size = "$capsSize"
 z = 180
 
@@ -249,12 +522,15 @@ id = "gamelistcarousel"
 kind = "carousel"
 of = "games"
 axis = "horizontal"
-visible = "$systemcarousel_visible"
+visible = "$gamelistcarousel_visible"
 rect = { h = 0.5, w = 1.0, x = 0.0, y = 0.15 }
-item = { h = 0.3, image = ["game.cover"], text = "${item.name}", w = "$gamelistcarousel_item_w" }
+favorite = false
+item = { color = "$textColor", font = "$gamelistcarousel_item_font", h = "$gamelistcarousel_item_h", image = ["game.cover"], size = "$coverTextSize", text = "${item.name}", text_fill = "$surfaceColor", text_w = 0.82, w = "$gamelistcarousel_item_w", wrap = true }
 loop = true
 opacity = 0.6
-selected = { opacity = 1.0, scale = 1.22 }
+repeat = true
+selected = { color = "$titleColor", margins = ["$gamelistcarousel_selected_margins_0", "$gamelistcarousel_selected_margins_0"], opacity = 1.0, scale = 1.22 }
+spacing = "$gamelistcarousel_spacing"
 z = 200
 
 [[view.gallery-gamelist.games.el]]
@@ -265,9 +541,10 @@ rect = { h = 0.1, w = "$gametitle_rect_w", x = 0.5, y = 0.735 }
 anchor = "center"
 align = "center"
 color = "$titleColor"
+container = { delay = 2.5, speed = 0.7 }
 font = "core/fonts/GoogleSansFlex-DisplayLight.ttf"
+long_text = "marquee"
 size = "$galleryTitleSize"
-valign = "top"
 z = 160
 
 [[view.gallery-gamelist.games.el]]
@@ -278,24 +555,25 @@ rect = { h = 0.04, w = "$genre_rect_w_2", x = 0.5, y = 0.672 }
 anchor = "center"
 align = "center"
 color = "$accentColor"
+container = { delay = 2.5, speed = 0.7 }
 font = "core/fonts/AtelierCaps-Medium.ttf"
+long_text = "marquee"
 size = "$capsSize"
 upper = true
-valign = "$header_valign"
-wrap = "$gamecount_wrap"
 z = 160
 
 [[view.gallery-gamelist.games.el]]
 id = "developer"
 kind = "text"
-text = "${game.developer}"
+text = "${game.developer|—}"
 rect = { h = 0.04, w = "$developer_rect_w_3", x = 0.5, y = 0.838 }
 anchor = "center"
 align = "center"
 color = "$titleColor"
+container = { delay = 2.5, speed = 0.7 }
 font = "core/fonts/GoogleSansFlex-Regular.ttf"
+long_text = "marquee"
 size = "$valueSize"
-valign = "top"
 z = 160
 
 [[view.gallery-gamelist.games.el]]
@@ -307,6 +585,7 @@ anchor = "center"
 align = "center"
 color = "$mutedColor"
 font = "core/fonts/AtelierCaps-Medium.ttf"
+long_text = "ellipsis"
 size = "$labelSize"
 upper = true
 z = 160
@@ -320,6 +599,7 @@ anchor = "center"
 align = "center"
 color = "$mutedColor"
 font = "core/fonts/AtelierCaps-Medium.ttf"
+long_text = "ellipsis"
 size = "$labelSize"
 upper = true
 z = 160
@@ -333,6 +613,7 @@ anchor = "center"
 align = "center"
 color = "$mutedColor"
 font = "core/fonts/AtelierCaps-Medium.ttf"
+long_text = "ellipsis"
 size = "$labelSize"
 upper = true
 z = 160
@@ -340,24 +621,26 @@ z = 160
 [[view.gallery-gamelist.games.el]]
 id = "players"
 kind = "text"
-text = "${game.players.count}"
+text = "${game.players.count|—}"
 rect = { h = 0.04, w = "$labelreleased_rect_w_3", x = "$labelplayers_rect_x_3", y = 0.838 }
 anchor = "center"
 align = "center"
 color = "$titleColor"
 font = "core/fonts/GoogleSansFlex-Regular.ttf"
+long_text = "ellipsis"
 size = "$valueSize"
 z = 160
 
 [[view.gallery-gamelist.games.el]]
 id = "releasedate"
 kind = "text"
-text = "${game.year}"
+text = "${game.year|—}"
 rect = { h = 0.04, w = "$labelreleased_rect_w_3", x = "$labelreleased_rect_x_2", y = 0.838 }
 anchor = "center"
 align = "center"
 color = "$titleColor"
 font = "core/fonts/GoogleSansFlex-Regular.ttf"
+long_text = "ellipsis"
 size = "$valueSize"
 z = 160
 
@@ -371,29 +654,32 @@ fit = "cover"
 opacity = "$atmosphereOpacity"
 z = 8
 
-# Detalhes: a tela de jogos com a capa, a ficha e os botões no lugar da lista.
+[[view.gallery-gamelist.games.el]]
+id = "collectiontitle"
+kind = "text"
+text = "${system.name|Suas coleções}"
+rect = { h = 0.06, w = 0.6, x = 0.147, y = 0.085 }
+anchor = "left"
+color = "#EFE9DFFF"
+font = "core/fonts/GoogleSansFlex-DisplayLight.ttf"
+long_text = "ellipsis"
+opacity = "$collectiontitle_opacity"
+size = 0.034
+z = 160
+
+# Detalhes: a tela de jogos do tema, com os botões no pé da lista, nas cores dela.
 [view.gallery-gamelist.details]
 base = "games"
-remove = ["gamelistcarousel", "gamelistinfo"]
-
-[[view.gallery-gamelist.details.el]]
-id = "fundo-ficha"
-kind = "rect"
-rect = { h = 0.53, w = 0.93, x = 0.035, y = 0.135 }
-fill = "#00000099"
-radius = 0.012
-z = 899
-
-[[view.gallery-gamelist.details.el]]
-id = "capa"
-kind = "image"
-src = ["game.cover", "game.screenshot"]
-rect = { h = 0.42, w = 0.9, x = 0.05, y = 0.15 }
-radius = 0.01
-z = 900
+remove = ["help"]
 
 [[view.gallery-gamelist.details.el]]
 id = "botoes"
 kind = "actions"
-rect = { h = 0.05, w = 0.9, x = 0.05, y = 0.59 }
+rect = { h = 0.045, w = 0.42, x = 0.02, y = 0.94 }
 z = 900
+fill = "#00000000"
+font = "$gamelistcarousel_item_font"
+color = "$textColor"
+selected_fill = "$accentColor"
+selected_color = "$titleColor"
+selected_bar = { w = "$gamelisttextlist_selected_bar_w", h = "$selectorH" }

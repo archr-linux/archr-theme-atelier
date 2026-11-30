@@ -1,0 +1,696 @@
+# O que cada sistema mostra do seu jeito (os arquivos por sistema do tema original).
+
+[system.switch.vars]
+caption_text = "Nintendo  ·  2017  ·  Console"
+description_text = "O Nintendo Switch é um console de videogame doméstico de oitava geração (2012-presente) desenvolvido e distribuído pela Nintendo. Foi lançado em 3 de março de 2017 na América do Norte a um preço de varejo de US$ 299,99. O console foi lançado simultaneamente no Japão (2017), Europa (2017), América do Sul (2017), Austrália (2017) e outros mercados mundiais (2017). O Switch foi projetado para ser um console híbrido, permitindo que os jogos sejam jogados em uma TV e, em seguida, em qualquer lugar, desacoplando o sistema e jogando na própria unidade portátil. Até a presente data, o console ainda está em produção."
+releaseyear_text = "2017"
+roomlight_tint = "#FF6550FF"
+roomlight_rect_w = 0.6
+roomlight_rect_x = 0.6442
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_3do"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_3do"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_3do"
+gamelistgrid_columns = "$gamelistgrid_columns_3do"
+gamelistgrid_item_h = "$gamelistgrid_item_h_3do"
+gamelistgrid_item_w = "$gamelistgrid_item_w_3do"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_3do"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_3do"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_3do"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_3do"
+
+[system.symbian.vars]
+caption_text = "Symbian Ltd.  ·  1997  ·  SO"
+description_text = "O Symbian é um sistema operacional (SO) móvel descontinuado e uma plataforma de computação projetada para smartphones. Foi originalmente desenvolvido como um sistema operacional de software proprietário para assistentes pessoais digitais em 1998 pelo consórcio Symbian Ltd. O Symbian OS é um descendente do EPOC da Psion e foi lançado exclusivamente em processadores ARM, embora existisse uma versão x86 não lançada. O Symbian foi usado por muitas das principais marcas de telefones celulares, como Samsung, Motorola, Sony Ericsson e, acima de tudo, pela Nokia. Ele também era predominante no Japão, com marcas como Fujitsu, Sharp e Mitsubishi. Como pioneiro que estabeleceu o setor de smartphones, foi o sistema operacional mais popular para smartphones em uma média mundial até o final de 2010, em uma época em que os smartphones eram de uso limitado, quando foi ultrapassado pelo iOS e pelo Android. Era notavelmente menos popular na América do Norte."
+systemart_src_0 = "systems/controllers-tagged/symbian.png"
+releaseyear_text = "1997"
+roomlight_tint = "#222222FF"
+roomlight_rect_w = 0.5947
+roomlight_rect_x = 0.6151
+
+[system.tanodragon.vars]
+caption_text = "Dragon Data  ·  1984  ·  Computador"
+description_text = "O Dragon 32 e o Dragon 64 são computadores domésticos criados na década de 1980. Os Dragons são muito parecidos com o TRS-80 Color Computer e foram produzidos para o mercado europeu pela Dragon Data, Ltd., inicialmente em Swansea, País de Gales, antes de se mudar para Port Talbot, País de Gales (até 1984) e pela Eurohard S.A. em Casar de Cáceres, Espanha (de 1984 a 1987), e para o mercado dos EUA pela Tano de Nova Orleans, Louisiana. Os números dos modelos refletem a principal diferença entre as duas máquinas, que têm 32 e 64 kilobytes de RAM, respectivamente."
+systemart_src_0 = "systems/controllers-tagged/tanodragon.png"
+releaseyear_text = "1984"
+roomlight_tint = "#309496FF"
+roomlight_rect_w = 0.2739
+roomlight_rect_x = 0.5029
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_3do"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_3do"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_3do"
+gamelistgrid_columns = "$gamelistgrid_columns_3do"
+gamelistgrid_item_h = "$gamelistgrid_item_h_3do"
+gamelistgrid_item_w = "$gamelistgrid_item_w_3do"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_3do"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_3do"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_3do"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_3do"
+
+[system.tg-cd.vars]
+caption_text = "NEC  ·  1989  ·  Console"
+description_text = """
+O CD-ROM² (pronuncia-se CD-ROM-ROM) é um acessório complementar para o PC Engine que foi lançado no Japão em 4 de dezembro de 1988. O complemento permite que as versões principais do console reproduzam jogos do PC Engine no formato de CD-ROM, além dos HuCards padrão. Isso tornou o PC Engine o primeiro console de videogame a usar CD-ROMs como mídia de armazenamento. O complemento consistia em dois dispositivos: o próprio CD player e a unidade de interface, que conecta o CD player ao console e fornece uma fonte de alimentação e saída unificadas para ambos.
+
+Posteriormente, foi lançado como TurboGrafx-CD nos Estados Unidos em novembro de 1989, com uma unidade de interface remodelada para se adequar ao formato diferente do console TurboGrafx-16. O TurboGrafx-CD tinha um preço de lançamento de US$ 399,99 e não incluía nenhum jogo. Fighting Street e Monster Lair foram os títulos de lançamento do TurboGrafx-CD; Ys Book I e II vieram logo em seguida."""
+systemart_src_0 = "systems/controllers-tagged/tg-cd.png"
+releaseyear_text = "1989"
+roomlight_tint = "#5B6559FF"
+roomlight_rect_w = 0.6
+roomlight_rect_x = 0.6301
+
+[system.tg16.vars]
+caption_text = "NEC  ·  1989  ·  Console"
+description_text = """
+O TurboGrafx-16, conhecido como PC Engine no Japão e na França, é um console de videogame doméstico de quarta geração de 16 bits projetado pela Hudson Soft e vendido pela NEC Home Electronics. Foi lançado no Japão em 1987 e na América do Norte em 1989. O modelo japonês foi importado e distribuído na França em 1989, e o Reino Unido e a Espanha receberam uma versão baseada no modelo americano, conhecida simplesmente como TurboGrafx. Foi o primeiro console lançado na era dos 16 bits, embora usasse uma CPU de 8 bits modificada. No Japão, o sistema foi lançado como concorrente do Famicom, mas o atraso no lançamento nos Estados Unidos fez com que ele acabasse competindo com o Sega Genesis e, posteriormente, com o Super Nintendo Entertainment System.
+
+O TurboGrafx-16 tem uma CPU de 8 bits, um codificador de cores de vídeo de 16 bits e um controlador de exibição de vídeo de 16 bits. As GPUs são capazes de exibir 482 cores simultaneamente, de um total de 512. Com dimensões de apenas 14 cm × 14 cm × 3,8 cm (5,5 pol. × 5,5 pol. × 1,5 pol.), o PC Engine japonês é o menor console de jogos domésticos já fabricado. Os jogos foram lançados em cartuchos HuCard e, posteriormente, no formato óptico de CD-ROM com o complemento TurboGrafx-CD."""
+systemart_src_0 = "systems/controllers-tagged/tg16.png"
+releaseyear_text = "1989"
+roomlight_tint = "#5B6559FF"
+roomlight_rect_w = 0.6
+roomlight_rect_x = 0.6301
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_3do"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_3do"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_3do"
+gamelistgrid_columns = "$gamelistgrid_columns_3do"
+gamelistgrid_item_h = "$gamelistgrid_item_h_3do"
+gamelistgrid_item_w = "$gamelistgrid_item_w_3do"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_3do"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_3do"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_3do"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_3do"
+
+[system.tg16cd.vars]
+caption_text = "NEC  ·  1989  ·  Console"
+description_text = """
+O CD-ROM² (pronuncia-se CD-ROM-ROM) é um acessório complementar para o PC Engine que foi lançado no Japão em 4 de dezembro de 1988. O complemento permite que as versões principais do console reproduzam jogos do PC Engine no formato de CD-ROM, além dos HuCards padrão. Isso tornou o PC Engine o primeiro console de videogame a usar CD-ROMs como mídia de armazenamento. O complemento consistia em dois dispositivos: o próprio CD player e a unidade de interface, que conecta o CD player ao console e fornece uma fonte de alimentação e saída unificadas para ambos.
+
+Posteriormente, foi lançado como TurboGrafx-CD nos Estados Unidos em novembro de 1989, com uma unidade de interface remodelada para se adequar ao formato diferente do console TurboGrafx-16. O TurboGrafx-CD tinha um preço de lançamento de US$ 399,99 e não incluía nenhum jogo. Fighting Street e Monster Lair foram os títulos de lançamento do TurboGrafx-CD; Ys Book I e II vieram logo em seguida."""
+systemart_src_0 = "systems/controllers-tagged/tg-cd.png"
+releaseyear_text = "1989"
+roomlight_tint = "#5B6559FF"
+roomlight_rect_w = 0.6
+roomlight_rect_x = 0.6301
+
+[system.ti99.vars]
+caption_text = "TI  ·  1981  ·  Computador"
+description_text = """
+O TI-99/4 é um computador doméstico lançado no final de 1979 pela Texas Instruments. Baseado no microprocessador TMS9900 da Texas Instruments, originalmente usado em minicomputadores, foi o primeiro computador doméstico de 16 bits. O controlador de exibição de vídeo associado fornece gráficos coloridos e um dos melhores suportes de sprite de sua época.
+
+Ele inclui um design interno simplificado, um teclado de deslocamento total, gráficos aprimorados e um sistema de expansão exclusivo. Com a metade do preço do modelo original, as vendas aumentaram significativamente. A TI ofereceu suporte ao 4A com periféricos, incluindo um sintetizador de voz e uma caixa de "Sistema de expansão de periféricos" para conter complementos de hardware. A TI liberou informações e ferramentas para desenvolvedores, mas a insistência em ser a única editora continuou a privar a plataforma de software."""
+releaseyear_text = "1981"
+roomlight_tint = "#5F6165FF"
+roomlight_rect_w = 0.4931
+roomlight_rect_x = 0.5796
+
+[system.tic-80.vars]
+caption_text = "Vadim Grigoruk  ·  2017  ·  Motor"
+description_text = "O TIC-80 é um computador de fantasia gratuito e de código aberto para criar, jogar e compartilhar pequenos jogos. Há ferramentas integradas para desenvolvimento: código, sprites, mapas, editores de som e a linha de comando, o que é suficiente para criar um minijogo retrô. Ao sair, você receberá um arquivo de cartucho, que pode ser armazenado e jogado no site. Além disso, o jogo pode ser empacotado em um player que funcione em todas as plataformas populares e distribuído como desejar. Para criar um jogo com estilo retrô, todo o processo de criação ocorre sob algumas limitações técnicas: Tela de 240x136 pixels, paleta de 16 cores, 256 sprites de 8x8 cores, som de 4 canais etc."
+releaseyear_text = "2017"
+roomlight_tint = "#140C1CFF"
+roomlight_rect_w = 0.3996
+roomlight_rect_x = 0.5469
+
+[system.tic80.vars]
+caption_text = "Vadim Grigoruk  ·  2017  ·  Motor"
+description_text = "O TIC-80 é um computador de fantasia gratuito e de código aberto para criar, jogar e compartilhar pequenos jogos. Há ferramentas integradas para desenvolvimento: código, sprites, mapas, editores de som e a linha de comando, o que é suficiente para criar um minijogo retrô. Ao sair, você receberá um arquivo de cartucho, que pode ser armazenado e jogado no site. Além disso, o jogo pode ser empacotado em um player que funcione em todas as plataformas populares e distribuído como desejar. Para criar um jogo com estilo retrô, todo o processo de criação ocorre sob algumas limitações técnicas: Tela de 240x136 pixels, paleta de 16 cores, 256 sprites de 8x8 cores, som de 4 canais etc."
+releaseyear_text = "2017"
+roomlight_tint = "#140C1CFF"
+roomlight_rect_w = 0.3996
+roomlight_rect_x = 0.5469
+
+[system.to8.vars]
+caption_text = "Thomson SA  ·  1986  ·  Computador"
+description_text = "O Thomson TO8 é um computador doméstico lançado pela empresa francesa Thomson SA em 1986, com um custo de 2.990 FF. Ele substitui seu antecessor, o Thomson TO7/70, embora permaneça essencialmente compatível.  Os novos recursos do TO8, como memória maior (256 KB) e melhores modos gráficos (alimentados pelo chip gráfico Thomson EF9369), são compartilhados com os outros computadores Thomson de terceira geração (MO6 e TO9+).  O TO8 tem uma unidade de fita e o Microsoft BASIC 1.0 (nas versões padrão e de 512 KB)[9] em sua ROM interna, e há uma unidade de disquete externa opcional. Os gráficos eram fornecidos pelo chip Thomson EF9369, permitindo a exibição de 16 cores de uma paleta de 4096.  Existem mais de 120 jogos para o sistema."
+systemart_src_0 = "systems/controllers-tagged/to8.png"
+releaseyear_text = "1986"
+roomlight_tint = "#2A539CFF"
+roomlight_rect_w = 0.3323
+roomlight_rect_x = 0.5233
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_3do"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_3do"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_3do"
+gamelistgrid_columns = "$gamelistgrid_columns_3do"
+gamelistgrid_item_h = "$gamelistgrid_item_h_3do"
+gamelistgrid_item_w = "$gamelistgrid_item_w_3do"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_3do"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_3do"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_3do"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_3do"
+
+[system.tools.vars]
+caption_text = "Pasta"
+description_text = "Programas, scripts e utilitários para gerenciar sua configuração."
+
+[system.triforce.vars]
+caption_text = "Sega  ·  2002  ·  Fliperama"
+description_text = "A Triforce (トライフォース) é uma placa de fliperama desenvolvida em uma joint venture entre a Sega, a Nintendo e a Namco. Ela é baseada no console de videogame Nintendo GameCube para reduzir os custos de desenvolvimento e permitiu a transferência de jogos de console doméstico para arcade e vice-versa. Seu nome é uma homenagem ao objeto mágico, muitas vezes procurado, da popular série The Legend of Zelda da Nintendo."
+systemart_src_0 = "systems/controllers-tagged/triforce.svg"
+releaseyear_text = "2002"
+roomlight_tint = "#9C6FAAFF"
+roomlight_rect_w = 0.5551
+roomlight_rect_x = 0.6013
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_3do"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_3do"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_3do"
+gamelistgrid_columns = "$gamelistgrid_columns_3do"
+gamelistgrid_item_h = "$gamelistgrid_item_h_3do"
+gamelistgrid_item_w = "$gamelistgrid_item_w_3do"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_3do"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_3do"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_3do"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_3do"
+
+[system.trs-80.vars]
+caption_text = "Tandy Corp.  ·  1977  ·  Computador"
+description_text = "O TRS-80 Micro Computer System (TRS-80, posteriormente renomeado como Modelo I para diferenciá-lo dos sucessores) é um microcomputador de mesa lançado em 1977 e vendido pela Tandy Corporation em suas lojas Radio Shack. O nome é uma abreviação de Tandy Radio Shack, Z80 [microprocessador]. É um dos primeiros computadores domésticos de varejo produzidos e comercializados em massa."
+releaseyear_text = "1977"
+roomlight_tint = "#5E6064FF"
+roomlight_rect_w = 0.6
+roomlight_rect_x = 0.6298
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_3do"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_3do"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_3do"
+gamelistgrid_columns = "$gamelistgrid_columns_3do"
+gamelistgrid_item_h = "$gamelistgrid_item_h_3do"
+gamelistgrid_item_w = "$gamelistgrid_item_w_3do"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_3do"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_3do"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_3do"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_3do"
+
+[system.type-x.vars]
+caption_text = "Sega  ·  2004  ·  Fliperama"
+description_text = """
+O Taito Type X é uma placa de sistema de arcade lançada em 2004 pela desenvolvedora e editora de jogos Taito.
+
+Com base na arquitetura de hardware de computadores pessoais, o Type X não é uma especificação para um único conjunto de hardware, mas sim uma plataforma modular que suporta várias configurações de hardware com diferentes níveis de capacidade gráfica. Essa flexibilidade permite que os desenvolvedores de jogos tenham opções limitadas para selecionar uma configuração que atenda aos requisitos específicos do jogo e permite que a plataforma como um todo ofereça suporte mais eficiente a títulos de jogos com necessidades de computação muito diferentes. Por exemplo, os modelos Type X+ e Type X2 têm potência de processamento gráfico aprimorada, que pode ser usada para melhorar o visual do jogo ou a saída para telas de alta resolução (HDTV). A placa Type X7 é usada principalmente em máquinas de pachinko no Japão. A Rawiya foi coproprietária da empresa que produziu essa placa de sistema."""
+systemart_src_0 = "systems/controllers-tagged/type-x.svg"
+releaseyear_text = "2004"
+roomlight_tint = "#2278C0FF"
+roomlight_rect_w = 0.5551
+roomlight_rect_x = 0.6013
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_3do"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_3do"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_3do"
+gamelistgrid_columns = "$gamelistgrid_columns_3do"
+gamelistgrid_item_h = "$gamelistgrid_item_h_3do"
+gamelistgrid_item_w = "$gamelistgrid_item_w_3do"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_3do"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_3do"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_3do"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_3do"
+
+[system.uzebox.vars]
+caption_text = "Belogic  ·  2008  ·  Console"
+description_text = """
+O Uzebox é um console de jogos de código aberto retro-minimalista de 8 bits. Ele é baseado em um microcontrolador de uso geral AVR de 8 bits fabricado pela Atmel. A particularidade do sistema é que ele usa um kernel acionado por interrupção e não tem buffer de quadros. Funções como geração de sinal de vídeo, renderização de blocos e mixagem de música são feitas em tempo real por uma tarefa em segundo plano, de modo que seu jogo pode ser facilmente desenvolvido em C.
+
+   O objetivo do projeto era ser o mais simples possível, mas ter som e gráficos bons o suficiente para implementar jogos interessantes. A ênfase foi colocada em torná-lo fácil e divertido de montar e programar para qualquer amador. O projeto final contém apenas dois chips: um ATmega644 e um conversor AD725 RGB para NTSC."""
+systemart_src_0 = "systems/controllers-tagged/uzebox.png"
+releaseyear_text = "2008"
+roomlight_tint = "#CE3D3DFF"
+roomlight_rect_w = 0.6
+roomlight_rect_x = 0.6448
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_3do"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_3do"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_3do"
+gamelistgrid_columns = "$gamelistgrid_columns_3do"
+gamelistgrid_item_h = "$gamelistgrid_item_h_3do"
+gamelistgrid_item_w = "$gamelistgrid_item_w_3do"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_3do"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_3do"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_3do"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_3do"
+
+[system.vectrex.vars]
+caption_text = "Smith Eng.  ·  1982  ·  Console"
+description_text = """
+O Vectrex é um console de videogame doméstico baseado em tela vetorial - o único já projetado e lançado para o mercado doméstico, desenvolvido pela Smith Engineering. Foi lançado pela primeira vez para o mercado da América do Norte em novembro de 1982 e, em seguida, para a Europa e o Japão em 1983. Originalmente fabricado pela General Consumer Electronics, foi posteriormente licenciado para a Milton Bradley após a aquisição da empresa. A Bandai lançou o sistema no Japão.
+
+O Vectrex, em contraste com outros sistemas de videogame disponíveis na época, apresentava um monitor CRT monocromático integrado e não precisava ser conectado a um aparelho de televisão, pois fornecia sua própria tela embutida. Um painel de controle com fio removível era montado e podia ser dobrado na base inferior do console. Os jogos incluíam sobreposições de folhas coloridas translúcidas que podiam ser colocadas sobre a tela monocromática. Vários periféricos foram produzidos, como um par de óculos 3D conhecido como "3D Imager" e uma "caneta de luz" que permitia que o jogador desenhasse diretamente na tela. Um jogo embutido, Mine Storm, podia ser jogado sem a necessidade de inserir um cartucho."""
+releaseyear_text = "1982"
+roomlight_tint = "#4794DCFF"
+roomlight_rect_w = 0.6
+roomlight_rect_x = 0.676
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_3do"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_3do"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_3do"
+gamelistgrid_columns = "$gamelistgrid_columns_3do"
+gamelistgrid_item_h = "$gamelistgrid_item_h_3do"
+gamelistgrid_item_w = "$gamelistgrid_item_w_3do"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_3do"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_3do"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_3do"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_3do"
+
+[system.vic20.vars]
+caption_text = "Commodore  ·  1980  ·  Computador"
+description_text = """
+O Commodore VIC-20 (conhecido como VC-20 na Alemanha e VIC-1001 no Japão) é um computador doméstico de 8 bits vendido pela Commodore Business Machines. O VIC-20 foi anunciado em 1980, cerca de três anos após o primeiro computador pessoal da Commodore, o PET. O VIC-20 foi o primeiro computador de qualquer descrição a vender um milhão de unidades. Ele foi descrito como "um dos primeiros computadores anti-especulativos e não-esotéricos por design... não mais relegado a amadores/entusiastas ou àqueles com dinheiro, o computador desenvolvido pela Commodore era o computador do futuro.
+
+O VIC-20 foi chamado de VC-20 na Alemanha porque a pronúncia de VIC com sotaque alemão soa como os palavrões alemães "fick" ou "wichsen". O termo VC foi comercializado como se fosse uma abreviação de VolksComputer ("computador do povo", semelhante a Volkswagen e Volksempfänger)."""
+releaseyear_text = "1980"
+roomlight_tint = "#286D98FF"
+roomlight_rect_w = 0.3635
+roomlight_rect_x = 0.5342
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_3do"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_3do"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_3do"
+gamelistgrid_columns = "$gamelistgrid_columns_3do"
+gamelistgrid_item_h = "$gamelistgrid_item_h_3do"
+gamelistgrid_item_w = "$gamelistgrid_item_w_3do"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_3do"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_3do"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_3do"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_3do"
+
+[system.videopac.vars]
+caption_text = "Philips  ·  1978  ·  Console"
+description_text = """
+O Magnavox Odyssey 2 (estilizado como Magnavox Odyssey²), também conhecido como Philips Odyssey 2, é um console de videogame doméstico de segunda geração lançado em 1978. Foi vendido na Europa como Philips Videopac G7000, no Brasil como Philips Odyssey e no Japão como Odyssey2 (オデッセイ2 odessei2). O Odyssey 2 foi um dos três principais consoles domésticos antes do colapso do mercado de videogames em 1983, juntamente com o Atari 2600 e o Intellivision.
+
+No início da década de 1970, a Magnavox foi pioneira no setor de videogames domésticos ao lançar com sucesso o primeiro console doméstico no mercado, o Odyssey, que foi rapidamente seguido por vários modelos posteriores, cada um com algumas melhorias tecnológicas. Em 1978, a Magnavox, agora uma subsidiária da Philips norte-americana, decidiu lançar um sucessor totalmente novo, o Odyssey 2.
+
+Em 2009, o site de videogames IGN nomeou o Odyssey 2 como o 21º maior console de videogame, de uma lista de 25."""
+systemart_src_0 = "systems/controllers-tagged/videopac.png"
+releaseyear_text = "1978"
+roomlight_tint = "#38435EFF"
+roomlight_rect_w = 0.3496
+roomlight_rect_x = 0.5294
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_3do"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_3do"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_3do"
+gamelistgrid_columns = "$gamelistgrid_columns_3do"
+gamelistgrid_item_h = "$gamelistgrid_item_h_3do"
+gamelistgrid_item_w = "$gamelistgrid_item_w_3do"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_3do"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_3do"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_3do"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_3do"
+
+[system.vircon32.vars]
+caption_text = "Carra  ·  2021  ·  Motor"
+description_text = "O Vircon32 é um console virtual inspirado nos sistemas clássicos de 16 e 32 bits, bem como na era dos fliperamas."
+releaseyear_text = "2021"
+roomlight_tint = "#3F616FFF"
+roomlight_rect_w = 0.6
+roomlight_rect_x = 0.6513
+gamelistcarousel_item_h = "$gamelistcarousel_item_h_gameandwatch"
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_gameandwatch"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_gameandwatch"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_gameandwatch"
+gamelistcarousel_visible = "$gamelistcarousel_visible_gameandwatch"
+gamelistgrid_item_h = "$gamelistgrid_item_h_gameandwatch"
+gamelistgrid_item_w = "$gamelistgrid_item_w_gameandwatch"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_gameandwatch"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_gameandwatch"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_gameandwatch"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_gameandwatch"
+gamelistcarousel_item_h_2 = "$gamelistcarousel_item_h_2_gameandwatch"
+gamelistcarousel_item_h_3 = "$gamelistcarousel_item_h_3_gameandwatch"
+
+[system.virtualboy.vars]
+caption_text = "Nintendo  ·  1995  ·  Portátil"
+description_text = """
+O Virtual Boy é um console de videogame portátil de mesa de 32 bits desenvolvido e fabricado pela Nintendo. Lançado em 1995, foi comercializado como o primeiro console capaz de exibir gráficos "3D" estereoscópicos. O jogador usa o console como um head-mounted display, colocando a cabeça contra a ocular para ver uma tela monocromática vermelha.
+
+Os jogos usam um efeito de paralaxe para criar a ilusão de profundidade. As vendas não atingiram as metas, e a Nintendo encerrou a distribuição e o desenvolvimento de jogos em 1996, tendo lançado apenas 22 jogos para o sistema."""
+releaseyear_text = "1995"
+roomlight_tint = "#F05148FF"
+roomlight_rect_w = 0.4501
+roomlight_rect_x = 0.5645
+
+[system.vpinball.vars]
+caption_text = "Visual Pinball  ·  2000  ·  Motor"
+description_text = "O Visual Pinball é um mecanismo de videogame gratuito e de código-fonte disponível para mesas de pinball e jogos semelhantes, como máquinas de pachinko. Ele inclui um editor de mesa, bem como o próprio simulador, e é executado no Microsoft Windows. Pode ser usado com o Visual PinMAME, um emulador de imagens ROM de máquinas de pinball reais."
+systemart_src_0 = "systems/controllers-tagged/vpinball.png"
+releaseyear_text = "2000"
+roomlight_tint = "#7DC7EAFF"
+roomlight_rect_w = 0.5965
+roomlight_rect_x = 0.6158
+
+[system.vsmile.vars]
+caption_text = "VTech  ·  2004  ·  Console"
+description_text = """
+O V.Smile (estilizado como V.SMILE TV LEARNING SYSTEM) é um console de videogame doméstico educacional de sexta geração fabricado e lançado pela VTech. Os títulos estão disponíveis em cartuchos de ROM chamados "Smartridges", para aproveitar a natureza educacional do sistema. Os gráficos são baseados principalmente em sprite. O console geralmente é vendido junto com um jogo específico, sendo que a maioria deles tem um jogo chamado Alphabet Park Adventure.
+
+Diversas variantes do console V.Smile são vendidas, incluindo versões portáteis ou modelos com funcionalidades adicionais, como controladores integrados a tablets sensíveis ao toque ou microfones. O V-Motion é uma variante importante com sua própria linha de software que inclui controladores sensíveis ao movimento e tem Smartriges projetados para aproveitar o "aprendizado ativo" relacionado ao movimento. O V-Motion e os Smartridges, no entanto, são totalmente compatíveis com outras variantes do V.Smile e com os V.Smile Smartridges, e um V-Motion Smartridge também pode ser reproduzido no console ou no dispositivo portátil V.Smile, embora com funcionalidade limitada. Entretanto, em 2010, os modelos novos e antigos do V.Smile foram descontinuados. A VTech ainda produziu jogos para o V.Smile até 2012.
+
+Alguns dos principais diferenciais entre os sistemas e a capacidade de utilizar plenamente todas as funções do jogo incluem as opções de microfone, tablet sensível ao toque, porta de joystick adicional (para jogos com dois jogadores), controle aprimorado com caneta ou game pad sensível ao movimento (com V-Motion)."""
+releaseyear_text = "2004"
+roomlight_tint = "#544D77FF"
+roomlight_rect_w = 0.6
+roomlight_rect_x = 0.6226
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_3do"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_3do"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_3do"
+gamelistgrid_columns = "$gamelistgrid_columns_3do"
+gamelistgrid_item_h = "$gamelistgrid_item_h_3do"
+gamelistgrid_item_w = "$gamelistgrid_item_w_3do"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_3do"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_3do"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_3do"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_3do"
+
+[system.wasm4.vars]
+caption_text = "Bruno Garcia  ·  2022  ·  Motor"
+description_text = "O WASM-4 é um console de jogos de fantasia de baixo nível para a criação de pequenos jogos com o WebAssembly. Os cartuchos de jogos (ROMs) são arquivos .wasm pequenos e autônomos que podem ser criados com qualquer linguagem de programação que compile para o WebAssembly."
+releaseyear_text = "2022"
+roomlight_tint = "#3A4E25FF"
+roomlight_rect_w = 0.3996
+roomlight_rect_x = 0.5469
+
+[system.wii.vars]
+caption_text = "Nintendo  ·  2006  ·  Console"
+description_text = """
+O Wii (conhecido não oficialmente como Nintendo Wii) é um console de videogame doméstico lançado pela Nintendo em 19 de novembro de 2006. Como um console de sétima geração, o Wii competiu com o Xbox 360 da Microsoft e o PlayStation 3 da Sony. A Nintendo declarou que seu console tem como alvo um público mais amplo do que o dos outros dois.
+
+No primeiro trimestre de 2016, o Wii liderava sua geração em relação ao PlayStation 3 e ao Xbox 360 em vendas mundiais, com mais de 101 milhões de unidades vendidas; em dezembro de 2009, o console bateu o recorde de vendas para um único mês nos Estados Unidos."""
+releaseyear_text = "2006"
+roomlight_tint = "#78C6EBFF"
+roomlight_rect_w = 0.3534
+roomlight_rect_x = 0.5307
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_3do"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_3do"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_3do"
+gamelistgrid_columns = "$gamelistgrid_columns_3do"
+gamelistgrid_item_h = "$gamelistgrid_item_h_3do"
+gamelistgrid_item_w = "$gamelistgrid_item_w_3do"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_3do"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_3do"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_3do"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_3do"
+
+[system.wiiu.vars]
+caption_text = "Nintendo  ·  2012  ·  Console"
+description_text = """
+O Wii U (WEE YOO) é um console de videogame doméstico desenvolvido pela Nintendo como sucessor do Wii. Lançado no final de 2012, é o primeiro console de videogame de oitava geração e competiu com o Xbox One da Microsoft e o PlayStation 4 da Sony.
+
+O Wii U é o primeiro console da Nintendo a suportar gráficos HD. O controle principal do sistema é o Wii U GamePad, que possui uma tela sensível ao toque integrada, botões direcionais, controles analógicos e botões de ação. A tela pode ser usada como um complemento da tela principal ou em jogos compatíveis para jogar diretamente no GamePad. O Wii U Pro Controller pode ser usado em seu lugar como uma alternativa mais tradicional. O Wii U é compatível com todos os softwares e acessórios do Wii. Os jogos podem ser compatíveis com qualquer combinação de GamePad, Wii Remote, Nunchuk, Balance Board ou o Classic Controller da Nintendo ou o Wii U Pro Controller. A funcionalidade on-line gira em torno da plataforma Nintendo Network e do Miiverse, um serviço integrado de rede social que permite aos usuários compartilhar conteúdo em comunidades específicas de jogos."""
+releaseyear_text = "2012"
+roomlight_tint = "#53A7D4FF"
+roomlight_rect_w = 0.5946
+roomlight_rect_x = 0.6151
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_3do"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_3do"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_3do"
+gamelistgrid_columns = "$gamelistgrid_columns_3do"
+gamelistgrid_item_h = "$gamelistgrid_item_h_3do"
+gamelistgrid_item_w = "$gamelistgrid_item_w_3do"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_3do"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_3do"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_3do"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_3do"
+
+[system.windows.vars]
+caption_text = "Microsoft  ·  1985  ·  SO"
+description_text = """
+O Windows é um grupo de várias famílias de sistemas operacionais gráficos proprietários desenvolvidos e comercializados pela Microsoft. Cada família atende a um determinado setor da indústria de computação. Por exemplo, o Windows NT para consumidores, o Windows Server para servidores e o Windows IoT para sistemas incorporados. As famílias extintas do Windows incluem o Windows 9x, o Windows Mobile e o Windows Phone.
+
+A primeira versão do Windows foi lançada em 20 de novembro de 1985, como um shell de sistema operacional gráfico para o MS-DOS, em resposta ao crescente interesse em interfaces gráficas de usuário (GUIs)."""
+systemart_src_0 = "systems/controllers-tagged/windows.svg"
+releaseyear_text = "1985"
+roomlight_tint = "#2DA7E0FF"
+roomlight_rect_w = 0.6
+roomlight_rect_x = 0.6384
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_3do"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_3do"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_3do"
+gamelistgrid_columns = "$gamelistgrid_columns_3do"
+gamelistgrid_item_h = "$gamelistgrid_item_h_3do"
+gamelistgrid_item_w = "$gamelistgrid_item_w_3do"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_3do"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_3do"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_3do"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_3do"
+
+[system.windows3x.vars]
+caption_text = "Microsoft  ·  1992  ·  SO"
+description_text = """
+O Windows é um grupo de várias famílias de sistemas operacionais gráficos proprietários desenvolvidos e comercializados pela Microsoft. Cada família atende a um determinado setor da indústria de computação. Por exemplo, o Windows NT para consumidores, o Windows Server para servidores e o Windows IoT para sistemas incorporados. As famílias extintas do Windows incluem o Windows 9x, o Windows Mobile e o Windows Phone.
+
+A primeira versão do Windows foi lançada em 20 de novembro de 1985, como um shell de sistema operacional gráfico para o MS-DOS, em resposta ao crescente interesse em interfaces gráficas de usuário (GUIs)."""
+releaseyear_text = "1992"
+roomlight_tint = "#2DA6E2FF"
+roomlight_rect_w = 0.6
+roomlight_rect_x = 0.68
+roomlight_rect_y = 0.2873
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_3do"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_3do"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_3do"
+gamelistgrid_columns = "$gamelistgrid_columns_3do"
+gamelistgrid_item_h = "$gamelistgrid_item_h_3do"
+gamelistgrid_item_w = "$gamelistgrid_item_w_3do"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_3do"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_3do"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_3do"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_3do"
+
+[system.windows9x.vars]
+caption_text = "Microsoft  ·  1998  ·  SO"
+description_text = """
+O Windows é um grupo de várias famílias de sistemas operacionais gráficos proprietários desenvolvidos e comercializados pela Microsoft. Cada família atende a um determinado setor da indústria de computação. Por exemplo, o Windows NT para consumidores, o Windows Server para servidores e o Windows IoT para sistemas incorporados. As famílias extintas do Windows incluem o Windows 9x, o Windows Mobile e o Windows Phone.
+
+A primeira versão do Windows foi lançada em 20 de novembro de 1985, como um shell de sistema operacional gráfico para o MS-DOS, em resposta ao crescente interesse em interfaces gráficas de usuário (GUIs)."""
+systemart_src_0 = "systems/controllers-tagged/windows9x.svg"
+releaseyear_text = "1998"
+roomlight_tint = "#6D99BFFF"
+roomlight_rect_w = 0.6
+roomlight_rect_x = 0.6384
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_3do"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_3do"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_3do"
+gamelistgrid_columns = "$gamelistgrid_columns_3do"
+gamelistgrid_item_h = "$gamelistgrid_item_h_3do"
+gamelistgrid_item_w = "$gamelistgrid_item_w_3do"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_3do"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_3do"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_3do"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_3do"
+
+[system.wonderswan.vars]
+caption_text = "Bandai  ·  1999  ·  Portátil"
+description_text = """
+O WonderSwan é um console de jogos portátil lançado no Japão pela Bandai. Ele foi desenvolvido pela empresa de Gunpei Yokoi, a Koto Laboratory, e pela Bandai, e foi a última peça de hardware desenvolvida por Yokoi antes de sua morte em 1997.
+
+Lançado em 1999 na quinta geração de consoles de videogame, o WonderSwan e seus dois modelos posteriores, o WonderSwan Color e o SwanCrystal, foram oficialmente suportados até serem descontinuados pela Bandai em 2003. Durante sua vida útil, nenhuma variação do WonderSwan foi lançada fora do Japão."""
+releaseyear_text = "1999"
+roomlight_tint = "#72C4BFFF"
+roomlight_rect_w = 0.5623
+roomlight_rect_x = 0.6038
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_3do"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_3do"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_3do"
+gamelistgrid_columns = "$gamelistgrid_columns_3do"
+gamelistgrid_item_h = "$gamelistgrid_item_h_3do"
+gamelistgrid_item_w = "$gamelistgrid_item_w_3do"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_3do"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_3do"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_3do"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_3do"
+
+[system.wonderswancolor.vars]
+caption_text = "Bandai  ·  2000  ·  Portátil"
+description_text = """
+O WonderSwan é um console de jogos portátil lançado no Japão pela Bandai. Ele foi desenvolvido pela empresa de Gunpei Yokoi, a Koto Laboratory, e pela Bandai, e foi a última peça de hardware desenvolvida por Yokoi antes de sua morte em 1997.
+
+Lançado em 1999 na quinta geração de consoles de videogame, o WonderSwan e seus dois modelos posteriores, o WonderSwan Color e o SwanCrystal, foram oficialmente suportados até serem descontinuados pela Bandai em 2003. Durante sua vida útil, nenhuma variação do WonderSwan foi lançada fora do Japão."""
+systemart_src_0 = "systems/controllers-tagged/wonderswancolor.png"
+releaseyear_text = "2000"
+roomlight_tint = "#38A8EAFF"
+roomlight_rect_w = 0.5584
+roomlight_rect_x = 0.6025
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_3do"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_3do"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_3do"
+gamelistgrid_columns = "$gamelistgrid_columns_3do"
+gamelistgrid_item_h = "$gamelistgrid_item_h_3do"
+gamelistgrid_item_w = "$gamelistgrid_item_w_3do"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_3do"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_3do"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_3do"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_3do"
+
+[system.x1.vars]
+caption_text = "Sharp  ·  1982  ·  Computador"
+description_text = """
+O X1 (エックスワン, Ekkusuwan), às vezes chamado de Sharp X1, é uma série de computadores domésticos lançados pela Sharp Corporation de 1982 a 1988. Ele era baseado em uma CPU Z80.
+
+Apesar de a Divisão de Computadores da Sharp Corporation ter lançado a série MZ, de repente a Divisão de Televisão lançou uma nova série de computadores chamada X1. Na época em que o X1 original foi lançado, todos os outros computadores domésticos geralmente tinham uma linguagem BASIC na ROM. Entretanto, o X1 não tinha uma ROM BASIC e precisava carregar o interpretador Hu-BASIC a partir de uma fita cassete. No entanto, o lado positivo é que esse conceito significava que havia uma área livre de RAM tão grande quanto possível quando não se usava o BASIC. Essa política foi originalmente copiada da série Sharp MZ, que era chamada de computadores limpos no Japão. O formato do gabinete do X1 também era muito mais elegante do que os outros da época e era possível selecionar uma variedade de cores de gabinete (inclusive vermelho).
+
+O monitor RGB do X1 tinha um sintonizador de televisão e uma tela de computador podia ser sobreposta à TV. Todas as funções da TV podiam ser controladas por um programa de computador. A fonte de caracteres era totalmente programável (também conhecida como PCG) com cores de 4 bits e era usada com eficiência em muitos jogos. A totalidade da memória VRAM foi mapeada na área de E/S, portanto, era controlada sem troca de banco. Como o X1 tinha esses recursos, ele era muito poderoso para software de jogos.
+
+Enquanto o X1 estava tendo dificuldades para vender, o PC8801 (da NEC) estava se tornando popular rapidamente no mercado japonês. Em 1984, a Sharp lançou a série X1 turbo com gráficos de alta resolução (640x400, enquanto o X1 tinha 640x200). Ela tinha muitas melhorias, mas a velocidade do clock ainda era de apenas 4 MHz. Em 1986, a Sharp lançou a série X1 turbo Z com um monitor RGB analógico de 4096 cores. Um gêmeo do X1, que tinha um motor de PC no gabinete, foi finalmente lançado como a última máquina da série X1 em 1987. Em seguida, essa série foi sucedida pela série X68000.
+
+A Sharp continua a vender combinações de PC/TV de mesa no Japão por meio de sua linha Aquos para Internet, onde um esquema de cores vermelho no estilo do X1 está disponível."""
+releaseyear_text = "1982"
+roomlight_tint = "#C2433AFF"
+roomlight_rect_w = 0.5905
+roomlight_rect_x = 0.6137
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_3do"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_3do"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_3do"
+gamelistgrid_columns = "$gamelistgrid_columns_3do"
+gamelistgrid_item_h = "$gamelistgrid_item_h_3do"
+gamelistgrid_item_w = "$gamelistgrid_item_w_3do"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_3do"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_3do"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_3do"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_3do"
+
+[system.x68000.vars]
+caption_text = "Sharp  ·  1987  ·  Computador"
+description_text = """
+O X68000 (japonês: エックス ろくまんはっせん, Hepburn: Ekkusu Rokuman Hassen) é um computador doméstico criado pela Sharp Corporation, lançado pela primeira vez em 1987 e vendido apenas no Japão.
+
+O primeiro modelo apresenta uma CPU Motorola 68000 de 10 MHz (daí o nome), 1 MB de RAM e nenhum disco rígido; o último modelo foi lançado em 1993 com uma CPU Motorola 68030 de 25 MHz, 4 MB de RAM e um disco rígido SCSI opcional de 80 MB. A RAM nesses sistemas pode ser expandida até 12 MB, embora a maioria dos jogos e aplicativos não exija mais de 2 MB."""
+releaseyear_text = "1987"
+roomlight_tint = "#6B6C71FF"
+roomlight_rect_w = 0.6
+roomlight_rect_x = 0.6781
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_3do"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_3do"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_3do"
+gamelistgrid_columns = "$gamelistgrid_columns_3do"
+gamelistgrid_item_h = "$gamelistgrid_item_h_3do"
+gamelistgrid_item_w = "$gamelistgrid_item_w_3do"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_3do"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_3do"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_3do"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_3do"
+
+[system.xbox.vars]
+caption_text = "Microsoft  ·  2001  ·  Console"
+description_text = """
+Xbox é uma marca de videogame criada e de propriedade da Microsoft. Ela representa uma série de consoles de videogame desenvolvidos pela Microsoft, com três consoles lançados na sexta, sétima e oitava gerações, respectivamente. A marca também representa aplicativos (jogos), serviços de streaming, um serviço on-line chamado Xbox Live e o braço de desenvolvimento chamado Xbox Game Studios.
+
+A marca foi introduzida pela primeira vez nos Estados Unidos em novembro de 2001, com o lançamento do console Xbox original."""
+releaseyear_text = "2001"
+roomlight_tint = "#66A853FF"
+roomlight_rect_w = 0.4615
+roomlight_rect_x = 0.5685
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_3do"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_3do"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_3do"
+gamelistgrid_columns = "$gamelistgrid_columns_3do"
+gamelistgrid_item_h = "$gamelistgrid_item_h_3do"
+gamelistgrid_item_w = "$gamelistgrid_item_w_3do"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_3do"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_3do"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_3do"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_3do"
+
+[system.xbox360.vars]
+caption_text = "Microsoft  ·  2005  ·  Console"
+description_text = """
+O Xbox 360 é um console de videogame doméstico desenvolvido pela Microsoft. Como sucessor do Xbox original, é o segundo console da série Xbox. Ele competiu com o PlayStation 3 da Sony e o Wii da Nintendo como parte da sétima geração de consoles de videogame. Foi apresentado oficialmente na MTV em 12 de maio de 2005, com informações detalhadas sobre o lançamento e os jogos anunciadas no final do mesmo mês na Electronic Entertainment Expo 2005.
+
+O Xbox 360 apresenta um serviço on-line, o Xbox Live, que foi expandido a partir de sua iteração anterior no Xbox original e recebeu atualizações regulares durante a vida útil do console. Disponível em variedades gratuitas e baseadas em assinatura, o Xbox Live permite aos usuários: jogar jogos on-line; fazer download de jogos (por meio do Xbox Live Arcade) e demos de jogos; comprar e transmitir músicas, programas de televisão e filmes por meio dos portais Xbox Music e Xbox Video; e acessar serviços de conteúdo de terceiros por meio de aplicativos de transmissão de mídia. Além dos recursos multimídia on-line, ele permite que os usuários transmitam mídia de PCs locais. Vários periféricos foram lançados, incluindo controladores sem fio, armazenamento expandido no disco rígido e a câmera de detecção de movimento Kinect. O lançamento desses serviços e periféricos adicionais ajudou a marca Xbox a deixar de ser apenas para jogos e passar a abranger todos os tipos de multimídia, transformando-a em um centro de entretenimento de computação na sala de estar."""
+releaseyear_text = "2005"
+roomlight_tint = "#91A919FF"
+roomlight_rect_w = 0.4902
+roomlight_rect_x = 0.5786
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_3do"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_3do"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_3do"
+gamelistgrid_columns = "$gamelistgrid_columns_3do"
+gamelistgrid_item_h = "$gamelistgrid_item_h_3do"
+gamelistgrid_item_w = "$gamelistgrid_item_w_3do"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_3do"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_3do"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_3do"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_3do"
+
+[system.xboxone.vars]
+caption_text = "Microsoft  ·  2013  ·  Console"
+description_text = """
+O Xbox One é um console de videogame doméstico de oitava geração  desenvolvido pela Microsoft. Ele foi lançado em 2013 como o sucessor do Xbox 360 e,  embora o marketing inicial tenha se concentrado em seus recursos multimídia e não em  seus recursos de jogos, isso mudou ao longo da vida útil do console.
+
+É notável que haja poucos exclusivos nesse console, pois a Microsoft começou a se  concentrar cada vez mais em oferecer a maioria dos jogos também no sistema  operacional Windows."""
+releaseyear_text = "2013"
+roomlight_tint = "#0099D7FF"
+roomlight_rect_w = 0.4905
+roomlight_rect_x = 0.5787
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_3do"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_3do"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_3do"
+gamelistgrid_columns = "$gamelistgrid_columns_3do"
+gamelistgrid_item_h = "$gamelistgrid_item_h_3do"
+gamelistgrid_item_w = "$gamelistgrid_item_w_3do"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_3do"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_3do"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_3do"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_3do"
+
+[system.zelda.vars]
+roomlight_rect_w = 0.3636
+roomlight_rect_x = 0.5343
+
+[system.zmachine.vars]
+caption_text = "J. Berez & M. Blank  ·  1979  ·  Motor"
+description_text = "A Z-machine é uma máquina virtual desenvolvida por Joel Berez e Marc Blank em 1979 e usada pela Infocom para seus jogos de aventura de texto. A Infocom compilava o código do jogo em arquivos que continham instruções da Z-machine (chamados de arquivos de história ou arquivos de código Z) e, portanto, podia portar suas aventuras de texto para uma nova plataforma simplesmente escrevendo uma implementação da Z-machine para essa plataforma. Com o grande número de sistemas incompatíveis de computadores domésticos em uso na época, essa era uma vantagem importante em relação ao uso de código nativo ou ao desenvolvimento de um compilador para cada sistema."
+systemart_src_0 = "systems/controllers-tagged/zmachine.png"
+releaseyear_text = "1979"
+roomlight_tint = "#000000FF"
+roomlight_rect_w = 0.4968
+roomlight_rect_x = 0.5809
+
+[system.zx81.vars]
+caption_text = "Sinclair  ·  1981  ·  Computador"
+description_text = """
+O ZX81 é um computador doméstico produzido pela Sinclair Research e fabricado em Dundee, Escócia, pela Timex Corporation. Foi lançado no Reino Unido em março de 1981 como o sucessor do ZX80 da Sinclair e projetado para ser uma introdução de baixo custo à computação doméstica para o público em geral. Foi um enorme sucesso; mais de 1,5 milhão de unidades foram vendidas. Nos Estados Unidos, ele foi inicialmente vendido como ZX-81 sob licença da Timex. Posteriormente, a Timex produziu suas próprias versões do ZX81: o Timex Sinclair 1000 e o Timex Sinclair 1500. Clones não autorizados do ZX81 foram produzidos em vários países.
+
+O ZX81 foi projetado para ser pequeno, simples e, acima de tudo, barato, com o menor número possível de componentes. A saída de vídeo é para um aparelho de televisão em vez de um monitor dedicado. Os programas e dados são carregados e salvos em cassetes de áudio compactos. Ele usa apenas quatro chips de silício e apenas 1 KB de memória. Não há chave liga/desliga nem peças móveis, com exceção de uma chave seletora de canais de TV VHF presente em alguns modelos. Ele tem um teclado de membrana sensível à pressão. As limitações do ZX81 levaram a um mercado de periféricos de terceiros para melhorar seus recursos. Seu gabinete e teclado diferenciados renderam ao designer Rick Dickinson um prêmio do Design Council.
+
+O ZX81 podia ser comprado por correio, pré-montado ou, por um preço menor, em forma de kit. Foi o primeiro computador doméstico de baixo custo para o mercado de massa a ser vendido em lojas de rua, lideradas pela W. H. Smith e, em breve, por muitos outros varejistas. O ZX81 marcou o momento em que a computação na Grã-Bretanha se tornou uma atividade para o público em geral, em vez de ser uma exclusividade de empresários e entusiastas da eletrônica. Ele gerou uma enorme comunidade de entusiastas, alguns dos quais fundaram suas próprias empresas produzindo software e hardware para o ZX81. Muitos passaram a desempenhar papéis importantes no setor britânico de computadores. O sucesso comercial do ZX81 fez da Sinclair Research um dos principais fabricantes de computadores da Grã-Bretanha e rendeu uma fortuna e um título de cavaleiro ao fundador da empresa, Sir Clive Sinclair."""
+releaseyear_text = "1981"
+roomlight_tint = "#B92E34FF"
+roomlight_rect_w = 0.3968
+roomlight_rect_x = 0.5459
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_3do"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_3do"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_3do"
+gamelistgrid_columns = "$gamelistgrid_columns_3do"
+gamelistgrid_item_h = "$gamelistgrid_item_h_3do"
+gamelistgrid_item_w = "$gamelistgrid_item_w_3do"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_3do"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_3do"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_3do"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_3do"
+
+[system.zxnext.vars]
+caption_text = "SpecNext Ltd.  ·  2017  ·  Computador"
+description_text = 'O ZX Spectrum Next é um computador doméstico de 8 bits, lançado inicialmente em 2017, que é compatível com o software e o hardware do ZX Spectrum de 1982. Ele também possui recursos aprimorados. Seu objetivo é atrair os entusiastas da retrocomputação e "incentivar uma nova geração de programadores de quarto", de acordo com Jim Bagley, membro do projeto.  Apesar do nome, a máquina não é diretamente afiliada à Sinclair Research Ltd, a Sir Clive Sinclair ou ao atual proprietário das marcas registradas, o Sky Group.'
+releaseyear_text = "2017"
+roomlight_tint = "#32323DFF"
+roomlight_rect_w = 0.6
+roomlight_rect_x = 0.6331
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_3do"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_3do"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_3do"
+gamelistgrid_columns = "$gamelistgrid_columns_3do"
+gamelistgrid_item_h = "$gamelistgrid_item_h_3do"
+gamelistgrid_item_w = "$gamelistgrid_item_w_3do"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_3do"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_3do"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_3do"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_3do"
+
+[system.zxspectrum.vars]
+caption_text = "Sinclair  ·  1982  ·  Computador"
+description_text = "O ZX Spectrum é um computador doméstico pessoal de 8 bits lançado no Reino Unido em 1982 pela Sinclair Research Ltd. Ele foi a continuação do Sinclair ZX81. O Spectrum foi lançado em oito modelos diferentes (embora os modelos após o Spectrum 128K tenham sido tecnicamente desenvolvidos e fabricados pela Amstrad), desde o modelo básico com 16 kB de RAM lançado em 1982 até o ZX Spectrum +3 com 128 kB de RAM e unidade de disquete integrada. O Spectrum foi um dos primeiros computadores domésticos do grande público no Reino Unido, com importância semelhante à do Commodore 64 nos EUA. O Commodore 64, o BBC Microcomputer e, mais tarde, a linha Amstrad CPC foram os principais rivais do Spectrum no mercado britânico durante o início da década de 1980."
+releaseyear_text = "1982"
+roomlight_tint = "#9A2514FF"
+roomlight_rect_w = 0.5341
+roomlight_rect_x = 0.5939
+gamelistcarousel_item_w = "$gamelistcarousel_item_w_3do"
+gamelistcarousel_selected_margins_0 = "$gamelistcarousel_selected_margins_0_3do"
+gamelistcarousel_spacing = "$gamelistcarousel_spacing_3do"
+gamelistgrid_columns = "$gamelistgrid_columns_3do"
+gamelistgrid_item_h = "$gamelistgrid_item_h_3do"
+gamelistgrid_item_w = "$gamelistgrid_item_w_3do"
+gamelistgrid_rect_h = "$gamelistgrid_rect_h_3do"
+gamelistgrid_rect_w = "$gamelistgrid_rect_w_3do"
+gamelistgrid_rect_x = "$gamelistgrid_rect_x_3do"
+gamelistgrid_rect_y = "$gamelistgrid_rect_y_3do"
